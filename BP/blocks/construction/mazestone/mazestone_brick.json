@@ -2,7 +2,7 @@
 	"format_version": "1.20.80",
 	"minecraft:block": {
 		"description": {
-			"identifier": "myth:mazestone_polished",
+			"identifier": "myth:mazestone_brick",
 			"menu_category": {
 				"category": "construction"
 			}
@@ -14,7 +14,7 @@
 				"explosion_resistance": 6
 			},
 			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 1.5
+				"seconds_to_destroy": 100
 			}
 		}
 	}

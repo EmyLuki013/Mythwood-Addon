@@ -2,7 +2,7 @@
 	"format_version": "1.20.80",
 	"minecraft:block": {
 		"description": {
-			"identifier": "myth:chiseled_mazestone",
+			"identifier": "myth:mazestone_border",
 			"menu_category": {
 				"category": "construction"
 			}
@@ -14,15 +14,15 @@
 				"explosion_resistance": 6
 			},
 			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 1.5
+				"seconds_to_destroy": 100
 			},
 			"minecraft:material_instances": {
 				"*": {
-					"texture": "myth_chiseled_mazestone",
+					"texture": "myth_mazestone_brick",
 					"render_method": "opaque"
 				},
 				"up": {
-					"texture": "myth_mazestone",
+					"texture": "myth_mazestone_border",
 					"render_method": "opaque"
 				},
 				"down": "up"

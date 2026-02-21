@@ -51,5 +51,29 @@
 	"myth:mazestone_polished": {
 		"sound": "stone",
 		"textures": "myth_mazestone_polished"
+	},
+	"myth:ghast_trap": {
+		"sound": "wood",
+		"textures": "myth_ghast_trap"
+	},
+	"myth:reappearing": {
+		"sound": "wood",
+		"textures": "myth_reappearing"
+	},
+	"myth:locked_vanishing": {
+		"sound": "wood",
+		"textures": "myth_locked_vanishing"
+	},
+	"myth:carminite_builder": {
+		"sound": "wood",
+		"textures": "myth_carminite_builder"
+	},
+	"myth:carminite_reactor": {
+		"sound": "wood",
+		"textures": "myth_carminite_reactor"
+	},
+	"myth:encased_towerwood": {
+		"sound": "wood",
+		"textures": "myth_encased_towerwood"
 	}
 }

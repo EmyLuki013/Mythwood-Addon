@@ -42,6 +42,27 @@
 		},
 		"myth_mazestone_polished": {
 			"textures": "textures/blocks/mazestone_polished"
+		},
+		"myth_ghast_trap": {
+			"textures": "textures/blocks/ghast_trap_side"
+		},
+		"myth_reappearing": {
+			"textures": "textures/blocks/reappearing"
+		},
+		"myth_locked_vanishing": {
+			"textures": "textures/blocks/locked_vanishing"
+		},
+		"myth_carminite_builder": {
+			"textures": "textures/blocks/carminite_builder"
+		},
+		"myth_carminite_reactor": {
+			"textures": "textures/blocks/carminite_reactor"
+		},
+		"myth_encased_towerwood": {
+			"textures": "textures/blocks/encased_towerwood"
+		},
+		"myth_encased_top": {
+			"textures": "textures/blocks/encassed_top"
 		}
 	}
 }

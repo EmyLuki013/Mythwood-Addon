@@ -14,7 +14,7 @@
 				"explosion_resistance": 6
 			},
 			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 1.5
+				"seconds_to_destroy": 100
 			}
 		}
 	}

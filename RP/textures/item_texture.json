@@ -29,6 +29,27 @@
 		},
 		"myth:fiery_boots": {
 			"textures": "textures/items/fiery_boots"
+		},
+		"myth_steeleaf": {
+			"textures": "textures/items/steeleaf"
+		},
+		"myth_knightmetal_ingot": {
+			"textures": "textures/items/knightmetal_ingot"
+		},
+		"myth_ironwood_ingot": {
+			"textures": "textures/items/ironwood_ingot"
+		},
+		"myth_steeleaf_sword": {
+			"textures": "textures/items/steeleaf_sword"
+		},
+		"myth_knightly_sword": {
+			"textures": "textures/items/knightly_sword"
+		},
+		"myth_glass_sword": {
+			"textures": "textures/items/glass_sword"
+		},
+		"myth_ironwood_sword": {
+			"textures": "textures/items/ironwood_sword"
 		}
 	}
 }

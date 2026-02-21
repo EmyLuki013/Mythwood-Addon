@@ -2,7 +2,7 @@
 	"format_version": "1.20.80",
 	"minecraft:block": {
 		"description": {
-			"identifier": "myth:decorative_mazestone_brick",
+			"identifier": "myth:mazestone_polished",
 			"menu_category": {
 				"category": "construction"
 			}
@@ -14,18 +14,7 @@
 				"explosion_resistance": 6
 			},
 			"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 1.5
-			},
-			"minecraft:material_instances": {
-				"*": {
-					"texture": "myth_decorative_mazestone_brick",
-					"render_method": "opaque"
-				},
-				"up": {
-					"texture": "myth_mazestone_brick",
-					"render_method": "opaque"
-				},
-				"down": "up"
+				"seconds_to_destroy": 100
 			}
 		}
 	}

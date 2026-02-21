@@ -15,5 +15,41 @@
 	"myth:canopy_log": {
 		"sound": "wood",
 		"textures": "myth:canopy_log"
+	},
+	"myth:mazestone": {
+		"sound": "stone",
+		"textures": "myth_mazestone"
+	},
+	"myth:mazestone_brick": {
+		"sound": "stone",
+		"textures": "myth_mazestone_brick"
+	},
+	"myth:chiseled_mazestone": {
+		"sound": "stone",
+		"textures": "myth_chiseled_mazestone"
+	},
+	"myth:decorative_mazestone_brick": {
+		"sound": "stone",
+		"textures": "myth_decorative_mazestone_brick"
+	},
+	"myth:cracked_mazestone_brick": {
+		"sound": "stone",
+		"textures": "myth_cracked_mazestone_brick"
+	},
+	"myth:mossy_mazestone_brick": {
+		"sound": "stone",
+		"textures": "myth_mossy_mazestone_brick"
+	},
+	"myth:mazestone_mosaic": {
+		"sound": "stone",
+		"textures": "myth_mazestone_mosaic"
+	},
+	"myth:mazestone_border": {
+		"sound": "stone",
+		"textures": "myth_mazestone_border"
+	},
+	"myth:mazestone_polished": {
+		"sound": "stone",
+		"textures": "myth_mazestone_polished"
 	}
 }

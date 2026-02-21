@@ -1023,6 +1023,36 @@
 				"0.2083": {
 					"effect": "roar"
 				}
+			},
+			"particle_effects": {
+				"0.75": {
+					"effect": "fire",
+					"locator": "lead"
+				},
+				"0.7917": {
+					"effect": "fire",
+					"locator": "lead2"
+				},
+				"0.8333": {
+					"effect": "fire",
+					"locator": "lead3"
+				},
+				"0.875": {
+					"effect": "fire",
+					"locator": "lead4"
+				},
+				"0.9167": {
+					"effect": "fire",
+					"locator": "lead5"
+				},
+				"0.9583": {
+					"effect": "fire",
+					"locator": "lead6"
+				},
+				"1.0": {
+					"effect": "fire",
+					"locator": "lead7"
+				}
 			}
 		},
 		"animation.hydra.roar": {

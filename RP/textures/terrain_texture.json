@@ -15,6 +15,33 @@
 		},
 		"myth:canopy_log_top": {
 			"textures": "textures/blocks/canopy_log_top"
+		},
+		"myth_mazestone": {
+			"textures": "textures/blocks/mazestone"
+		},
+		"myth_mazestone_brick": {
+			"textures": "textures/blocks/mazestone_brick"
+		},
+		"myth_chiseled_mazestone": {
+			"textures": "textures/blocks/chiseled_mazestone"
+		},
+		"myth_decorative_mazestone_brick": {
+			"textures": "textures/blocks/decorative_mazestone_brick"
+		},
+		"myth_cracked_mazestone_brick": {
+			"textures": "textures/blocks/cracked_mazestone_brick"
+		},
+		"myth_mossy_mazestone_brick": {
+			"textures": "textures/blocks/mossy_mazestone_brick"
+		},
+		"myth_mazestone_mosaic": {
+			"textures": "textures/blocks/mazestone_mosaic"
+		},
+		"myth_mazestone_border": {
+			"textures": "textures/blocks/mazestone_border"
+		},
+		"myth_mazestone_polished": {
+			"textures": "textures/blocks/mazestone_polished"
 		}
 	}
 }

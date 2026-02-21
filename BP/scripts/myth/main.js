@@ -1,1 +1,1 @@
-import { world } from '@minecraft/server';
+import './fiery.js';

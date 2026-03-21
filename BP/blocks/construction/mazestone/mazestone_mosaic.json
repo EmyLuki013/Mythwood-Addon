@@ -18,11 +18,11 @@
 			},
 			"minecraft:material_instances": {
 				"*": {
-					"texture": "myth_mazestone_brick",
+					"texture": "myth:mazestone_brick",
 					"render_method": "opaque"
 				},
 				"up": {
-					"texture": "myth_mazestone_mosaic",
+					"texture": "myth:mazestone_mosaic",
 					"render_method": "opaque"
 				},
 				"down": "up"

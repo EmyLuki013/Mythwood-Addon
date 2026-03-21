@@ -15,7 +15,7 @@
 			"minecraft:durability": {
 				"max_durability": 251
 			},
-			"minecraft:icon": "myth_knightly_sword",
+			"minecraft:icon": "myth:knightly_sword",
 			"minecraft:damage": 7,
 			"minecraft:enchantable": {
 				"value": 14,

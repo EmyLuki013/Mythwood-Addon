@@ -18,62 +18,61 @@
 	},
 	"myth:mazestone": {
 		"sound": "stone",
-		"textures": "myth_mazestone"
+		"textures": "myth:mazestone"
 	},
 	"myth:mazestone_brick": {
 		"sound": "stone",
-		"textures": "myth_mazestone_brick"
+		"textures": "myth:mazestone_brick"
 	},
 	"myth:chiseled_mazestone": {
 		"sound": "stone",
-		"textures": "myth_chiseled_mazestone"
+		"textures": "myth:chiseled_mazestone"
 	},
 	"myth:decorative_mazestone_brick": {
 		"sound": "stone",
-		"textures": "myth_decorative_mazestone_brick"
+		"textures": "myth:decorative_mazestone_brick"
 	},
 	"myth:cracked_mazestone_brick": {
 		"sound": "stone",
-		"textures": "myth_cracked_mazestone_brick"
+		"textures": "myth:cracked_mazestone_brick"
 	},
 	"myth:mossy_mazestone_brick": {
 		"sound": "stone",
-		"textures": "myth_mossy_mazestone_brick"
+		"textures": "myth:mossy_mazestone_brick"
 	},
 	"myth:mazestone_mosaic": {
 		"sound": "stone",
-		"textures": "myth_mazestone_mosaic"
+		"textures": "myth:mazestone_mosaic"
 	},
 	"myth:mazestone_border": {
 		"sound": "stone",
-		"textures": "myth_mazestone_border"
+		"textures": "myth:mazestone_border"
 	},
 	"myth:mazestone_polished": {
 		"sound": "stone",
-		"textures": "myth_mazestone_polished"
+		"textures": "myth:mazestone_polished"
 	},
 	"myth:ghast_trap": {
-		"sound": "wood",
-		"textures": "myth_ghast_trap"
+		"sound": "wood"
 	},
 	"myth:reappearing": {
 		"sound": "wood",
-		"textures": "myth_reappearing"
+		"textures": "myth:reappearing"
 	},
 	"myth:locked_vanishing": {
 		"sound": "wood",
-		"textures": "myth_locked_vanishing"
+		"textures": "myth:locked_vanishing"
 	},
 	"myth:carminite_builder": {
 		"sound": "wood",
-		"textures": "myth_carminite_builder"
+		"textures": "myth:carminite_builder"
 	},
 	"myth:carminite_reactor": {
 		"sound": "wood",
-		"textures": "myth_carminite_reactor"
+		"textures": "myth:carminite_reactor"
 	},
 	"myth:encased_towerwood": {
 		"sound": "wood",
-		"textures": "myth_encased_towerwood"
+		"textures": "myth:encased_towerwood"
 	}
 }

@@ -15,7 +15,7 @@
 			"minecraft:durability": {
 				"max_durability": 251
 			},
-			"minecraft:icon": "myth_glass_sword",
+			"minecraft:icon": "myth:glass_sword",
 			"minecraft:damage": 40,
 			"minecraft:enchantable": {
 				"value": 14,

@@ -5,64 +5,64 @@
 	"texture_name": "atlas.terrain",
 	"texture_data": {
 		"myth:canopy_leaves": {
-			"textures": "textures/blocks/canopy_leaves"
+			"textures": "textures/blocks/nature/canopy_leaves"
 		},
 		"myth:canopy_leaves2": {
-			"textures": "textures/blocks/canopy_leaves2"
+			"textures": "textures/blocks/nature/canopy_leaves2"
 		},
 		"myth:canopy_log": {
-			"textures": "textures/blocks/canopy_log"
+			"textures": "textures/blocks/nature/canopy_log"
 		},
 		"myth:canopy_log_top": {
-			"textures": "textures/blocks/canopy_log_top"
+			"textures": "textures/blocks/nature/canopy_log_top"
 		},
-		"myth_mazestone": {
-			"textures": "textures/blocks/mazestone"
+		"myth:mazestone": {
+			"textures": "textures/blocks/construction/mazestone/mazestone"
 		},
-		"myth_mazestone_brick": {
-			"textures": "textures/blocks/mazestone_brick"
+		"myth:mazestone_brick": {
+			"textures": "textures/blocks/construction/mazestone/mazestone_brick"
 		},
-		"myth_chiseled_mazestone": {
-			"textures": "textures/blocks/chiseled_mazestone"
+		"myth:chiseled_mazestone": {
+			"textures": "textures/blocks/construction/mazestone/chiseled_mazestone"
 		},
-		"myth_decorative_mazestone_brick": {
-			"textures": "textures/blocks/decorative_mazestone_brick"
+		"myth:decorative_mazestone_brick": {
+			"textures": "textures/blocks/construction/mazestone/decorative_mazestone_brick"
 		},
-		"myth_cracked_mazestone_brick": {
-			"textures": "textures/blocks/cracked_mazestone_brick"
+		"myth:cracked_mazestone_brick": {
+			"textures": "textures/blocks/construction/mazestone/cracked_mazestone_brick"
 		},
-		"myth_mossy_mazestone_brick": {
-			"textures": "textures/blocks/mossy_mazestone_brick"
+		"myth:mossy_mazestone_brick": {
+			"textures": "textures/blocks/construction/mazestone/mossy_mazestone_brick"
 		},
-		"myth_mazestone_mosaic": {
-			"textures": "textures/blocks/mazestone_mosaic"
+		"myth:mazestone_mosaic": {
+			"textures": "textures/blocks/construction/mazestone/mazestone_mosaic"
 		},
-		"myth_mazestone_border": {
-			"textures": "textures/blocks/mazestone_border"
+		"myth:mazestone_border": {
+			"textures": "textures/blocks/construction/mazestone/mazestone_border"
 		},
-		"myth_mazestone_polished": {
-			"textures": "textures/blocks/mazestone_polished"
+		"myth:mazestone_polished": {
+			"textures": "textures/blocks/construction/mazestone/mazestone_polished"
 		},
-		"myth_ghast_trap": {
-			"textures": "textures/blocks/ghast_trap_side"
+		"myth:ghast_trap": {
+			"textures": "textures/blocks/redstone/ghast_trap_side"
 		},
-		"myth_reappearing": {
-			"textures": "textures/blocks/reappearing"
+		"myth:reappearing": {
+			"textures": "textures/blocks/redstone/reappearing"
 		},
-		"myth_locked_vanishing": {
-			"textures": "textures/blocks/locked_vanishing"
+		"myth:locked_vanishing": {
+			"textures": "textures/blocks/redstone/locked_vanishing"
 		},
-		"myth_carminite_builder": {
-			"textures": "textures/blocks/carminite_builder"
+		"myth:carminite_builder": {
+			"textures": "textures/blocks/redstone/carminite_builder"
 		},
-		"myth_carminite_reactor": {
-			"textures": "textures/blocks/carminite_reactor"
+		"myth:carminite_reactor": {
+			"textures": "textures/blocks/redstone/carminite_reactor"
 		},
-		"myth_encased_towerwood": {
-			"textures": "textures/blocks/encased_towerwood"
+		"myth:encased_towerwood": {
+			"textures": "textures/blocks/redstone/encased_towerwood"
 		},
-		"myth_encased_top": {
-			"textures": "textures/blocks/encassed_top"
+		"myth:encased_top": {
+			"textures": "textures/blocks/redstone/encassed_top"
 		}
 	}
 }

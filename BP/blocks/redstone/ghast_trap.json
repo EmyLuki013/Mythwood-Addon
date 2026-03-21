@@ -16,17 +16,18 @@
 				"explosion_resistance": 30
 			},
 			"minecraft:map_color": "#D0A66A",
+			"minecraft:geometry": "minecraft:geometry.full_block",
 			"minecraft:material_instances": {
 				"*": {
-					"texture": "myth_ghast_trap",
+					"texture": "myth:ghast_trap",
 					"render_method": "opaque"
 				},
 				"up": {
-					"texture": "myth_encased_top",
+					"texture": "myth:encased_top",
 					"render_method": "opaque"
 				},
 				"down": {
-					"texture": "myth_encased_towerwood",
+					"texture": "myth:encased_towerwood",
 					"render_method": "opaque"
 				}
 			}

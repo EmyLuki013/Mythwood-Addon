@@ -1,30 +1,48 @@
-pack.name=Mythwood RP
+pack.name=Mythwood RP (Dev-0.0.1)
 pack.description=Um remake de Twilight Forest para bedrock!
-item.spawn_egg.entity.myth:hydra.name=Spawn Hydra
-entity.myth:hydra.name=Hydra
-item.spawn_egg.entity.myth:naga.name=Spawn Naga
-entity.myth:naga.name=Naga
-item.spawn_egg.entity.myth:lich.name=Spawn Lich
-entity.myth:lich.name=Lich
-item.spawn_egg.entity.myth:ice_queen.name=Spawn Ice Queen
-entity.myth:ice_queen.name=Ice Queen
-item.spawn_egg.entity.myth:pinguim.name=Spawn Pinguim
-entity.myth:pinguim.name=Pinguim
-tile.myth:canopy_leaves.name=Canopy Leaves
-tile.myth:canopy_leaves2.name=Canopy Leaves 2
-tile.myth:canopy_log.name=Canopy Log
-item.spawn_egg.entity.myth:minoshroom.name=Spawn Minoshroom
-entity.myth:minoshroom.name=Minoshroom
-item.spawn_egg.entity.myth:ice_giant.name=Spawn Ice Giant
-entity.myth:ice_giant.name=Ice Giant
-item.spawn_egg.entity.myth:yeti.name=Spawn Yeti
-entity.myth:yeti.name=Yeti
+
+item.myth:steeleaf=Steeleaf
+item.myth:knightmetal_ingot=Knightmetal Ingot
+item.myth:ironwood_ingot=Ironwood Ingot
 item.myth:fiery_ingot=Fiery Ingot
-item.myth:fiery_sword=Fiery Sword
+
 item.myth:fiery_helmet=Fiery Helmet
 item.myth:fiery_chestplate=Fiery Chestplate
 item.myth:fiery_leggings=Fiery Leggings
 item.myth:fiery_boots=Fiery Boots
+
+item.myth:fiery_sword=Fiery Sword
+item.myth:steeleaf_sword=Steeleaf Sword
+item.myth:knightly_sword=Knightly Sword
+item.myth:glass_sword=Glass Sword
+item.myth:ironwood_sword=Ironwood Sword
+
+item.myth:tri_bow=Tri-bow
+item.myth:seeker_bow=Seeker Bow
+item.myth:ender_bow=Ender Bow
+item.myth:ice_bow=Ice Bow
+
+item.spawn_egg.entity.myth:hydra.name=Spawn Hydra
+item.spawn_egg.entity.myth:naga.name=Spawn Naga
+item.spawn_egg.entity.myth:lich.name=Spawn Lich
+item.spawn_egg.entity.myth:ice_queen.name=Spawn Ice Queen
+item.spawn_egg.entity.myth:pinguim.name=Spawn Pinguim
+item.spawn_egg.entity.myth:yeti.name=Spawn Yeti
+item.spawn_egg.entity.myth:ice_giant.name=Spawn Ice Giant
+item.spawn_egg.entity.myth:minoshroom.name=Spawn Minoshroom
+
+entity.myth:hydra.name=Hydra
+entity.myth:naga.name=Naga
+entity.myth:lich.name=Lich
+entity.myth:ice_queen.name=Ice Queen
+entity.myth:pinguim.name=Pinguim
+entity.myth:minoshroom.name=Minoshroom
+entity.myth:ice_giant.name=Ice Giant
+entity.myth:yeti.name=Yeti
+
+tile.myth:canopy_leaves.name=Canopy Leaves
+tile.myth:canopy_leaves2.name=Canopy Leaves 2
+tile.myth:canopy_log.name=Canopy Log
 tile.myth:mazestone.name=Mazestone
 tile.myth:mazestone_brick.name=Mazestone Brick
 tile.myth:chiseled_mazestone.name=Chiseled Mazestone
@@ -40,10 +58,3 @@ tile.myth:locked_vanishing.name=Locked Vanishing
 tile.myth:carminite_builder.name=Carminite Builder
 tile.myth:carminite_reactor.name=Carminite Reactor
 tile.myth:encased_towerwood.name=Encased Towerwood
-item.myth:steeleaf=Steeleaf
-item.myth:knightmetal_ingot=Knightmetal Ingot
-item.myth:ironwood_ingot=Ironwood Ingot
-item.myth:steeleaf_sword=Steeleaf Sword
-item.myth:knightly_sword=Knightly Sword
-item.myth:glass_sword=Glass Sword
-item.myth:ironwood_sword=Ironwood Sword

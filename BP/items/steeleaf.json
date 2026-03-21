@@ -8,7 +8,7 @@
 			}
 		},
 		"components": {
-			"minecraft:icon": "myth_steeleaf"
+			"minecraft:icon": "myth:steeleaf"
 		}
 	}
 }

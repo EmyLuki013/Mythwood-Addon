@@ -74,5 +74,8 @@
 	"myth:encased_towerwood": {
 		"sound": "wood",
 		"textures": "myth:encased_towerwood"
+	},
+	"myth:freezing_ice": {
+		"sound": "glass"
 	}
 }

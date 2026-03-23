@@ -25,7 +25,7 @@
 				"scale_power_by_draw_duration": true,
 				"ammunition": [
 					{
-						"item": "minecraft:arrow",
+						"item": "myth:tri_arrow",
 						"use_offhand": true,
 						"search_inventory": true,
 						"use_in_creative": true

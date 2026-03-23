@@ -12,6 +12,12 @@
 			"sounds": [
 				"sounds/mob/penguin/hurt"
 			]
+		},
+		"random.freezing": {
+			"category": "neutral",
+			"sounds": [
+				"sounds/random/freezing"
+			]
 		}
 	}
 }

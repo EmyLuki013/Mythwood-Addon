@@ -21,6 +21,10 @@ item.myth:tri_bow=Tri-bow
 item.myth:seeker_bow=Seeker Bow
 item.myth:ender_bow=Ender Bow
 item.myth:ice_bow=Ice Bow
+item.myth:ender_arrow=Ender Arrow
+item.myth:ice_arrow=Ice Arrow
+item.myth:seeker_arrow=Seeker Arrow
+item.myth:tri_arrow=Tri-Arrow
 
 item.spawn_egg.entity.myth:hydra.name=Spawn Hydra
 item.spawn_egg.entity.myth:naga.name=Spawn Naga
@@ -40,6 +44,11 @@ entity.myth:minoshroom.name=Minoshroom
 entity.myth:ice_giant.name=Ice Giant
 entity.myth:yeti.name=Yeti
 
+entity.myth:ender_arrow.name=Ender Arrow
+entity.myth:ice_arrow.name=Ice Arrow
+entity.myth:seeker_arrow.name=Seeker Arrow
+entity.myth:tri_arrow.name=Tri-Arrow
+
 tile.myth:canopy_leaves.name=Canopy Leaves
 tile.myth:canopy_leaves2.name=Canopy Leaves 2
 tile.myth:canopy_log.name=Canopy Log
@@ -58,3 +67,4 @@ tile.myth:locked_vanishing.name=Locked Vanishing
 tile.myth:carminite_builder.name=Carminite Builder
 tile.myth:carminite_reactor.name=Carminite Reactor
 tile.myth:encased_towerwood.name=Encased Towerwood
+tile.myth:freezing_ice.name=Freezing Ice

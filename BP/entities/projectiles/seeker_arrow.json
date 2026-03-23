@@ -1,0 +1,136 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "myth:seeker_arrow",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "myth:despawn": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:timer": {
+        "looping": false,
+        "time": [
+          10,
+          10
+        ],
+        "time_down_event": {
+          "event": "myth:despawn",
+          "target": "self"
+        }
+      },
+      "minecraft:collision_box": {
+        "width": 0.25,
+        "height": 0.25
+      },
+      "minecraft:type_family": {
+        "family": [
+          "seeker_arrow"
+        ]
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 3,
+        "entity_types": [
+          {
+            "filters": {
+              "all_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "player"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "seeker_arrow"
+                }
+              ]
+            },
+            "max_dist": 70
+          }
+        ],
+        "must_see": true
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1
+      },
+      "minecraft:attack": {
+        "damage": [
+          1,
+          4
+        ]
+      },
+      "minecraft:movement": {
+        "value": 5.8
+      },
+      "minecraft:movement.glide": {
+        "start_speed": 1.5,
+        "speed_when_turning": 2.7
+      },
+      "minecraft:follow_range": {
+        "value": 64,
+        "max": 64
+      },
+      "minecraft:behavior.swoop_attack": {
+        "priority": 2,
+        "damage_reach": 0.2,
+        "speed_multiplier": 1.0,
+        "delay_range": [
+          10.0,
+          20.0
+        ]
+      },
+      "minecraft:behavior.circle_around_anchor": {
+        "priority": 3,
+        "radius_change": 1.0,
+        "radius_adjustment_chance": 0.004,
+        "height_adjustment_chance": 0.002857,
+        "goal_radius": 1.0,
+        "angle_change": 15.0,
+        "radius_range": [
+          5.0,
+          15.0
+        ],
+        "height_offset_range": [
+          -4.0,
+          5.0
+        ],
+        "height_above_target_range": [
+          5.0,
+          10.0
+        ]
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:conditional_bandwidth_optimization": {
+        "default_values": {
+          "max_optimized_distance": 80.0,
+          "max_dropped_ticks": 7,
+          "use_motion_prediction_hints": true
+        }
+      }
+    },
+    "events": {
+      "myth:despawn": {
+        "add": {
+          "component_groups": [
+            "myth:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:centaurshroom_death",
+      "materials": {
+        "default": "zombie"
+      },
+      "textures": {
+        "default": "textures/entity/210_centaurshroom"
+      },
+      "geometry": {
+        "default": "geometry.210_centaurshroom"
+      },
+      "animations": {
+        "idle": "animation.210_centaurshroom.death"
+      },
+      "scripts": {
+        "animate": ["idle"]
+      },
+      "spawn_egg": {
+        "texture": "210_centaurshroom_egg"
+      },
+      "render_controllers": ["controller.render.zombie"]
+    }
+  }
+}

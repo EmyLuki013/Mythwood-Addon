@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mythwood:cracked_mazestone_brick",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:map_color": "#808080",
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 20
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 43
+      },
+      "minecraft:loot": "loot_tables/blocks/cracked_mazestone_brick.json"
+    }
+  }
+}

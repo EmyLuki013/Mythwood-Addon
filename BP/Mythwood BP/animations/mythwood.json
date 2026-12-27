@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.210_naga_poison": {
+      "timeline": {
+        "0.0": "/effect @e [family=!naga210,r=9] fatal_poison 4 2"
+      },
+      "animation_length": 0.05,
+      "loop": true
+    },
+    "animation.210_naga_grab": {
+      "timeline": {
+        "0.0": [
+          "/tp @e [type=!item,type=!player,family=!naga210,r=20,c=3] ~ ~1 ~",
+          "/tp @a [r=20,c=3,m=!c] ~ ~1 ~",
+          "/gamerule sendcommandfeedback false",
+          "/effect @e [family=!naga210,r=6] poison 3 1"
+        ]
+      },
+      "animation_length": 0.1,
+      "loop": true
+    }
+  }
+}

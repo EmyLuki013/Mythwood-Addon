@@ -1,0 +1,20 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.210_minotaur.idle": {
+			"loop": true,
+			"animation_length": 10000,
+			"bones": {
+				"body": {
+					"rotation": ["-math.cos(query.anim_time*80)*3", 0, 0]
+				},
+				"head": {
+					"rotation": ["-math.sin(query.anim_time*80)*5+query.target_x_rotation*1.4", "query.target_y_rotation*1.5", 0]
+				},
+				"hair": {
+					"rotation": ["-math.cos(query.anim_time*80)*3", 0, 0]
+				}
+			}
+		}
+	}
+}

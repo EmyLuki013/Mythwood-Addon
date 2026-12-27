@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.210_mythwood_move": {
+      "initial_state": "default_state",
+      "states": {
+        "default_state": {
+          "animations": [
+            {
+              "move": "query.modified_move_speed"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

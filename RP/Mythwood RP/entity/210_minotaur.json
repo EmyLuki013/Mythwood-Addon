@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:minotaur",
+      "materials": {
+        "default": "zombie"
+      },
+      "textures": {
+        "default": "textures/entity/210_minotaur"
+      },
+      "geometry": {
+        "default": "geometry.210_minotaur"
+      },
+      "animations": {
+        "controller": "controller.animation.210_mythwood_move",
+        "controller2": "controller.animation.210_mythwood_attack",
+        "move": "animation.210_minotaur.move",
+        "idle": "animation.210_minotaur.idle",
+        "attack": "animation.210_minotaur.attack"
+      },
+      "scripts": {
+        "animate": ["controller", "idle", "controller2"]
+      },
+      "spawn_egg": {
+        "texture": "210_minotaur_egg"
+      },
+      "render_controllers": ["controller.render.zombie"]
+    }
+  }
+}

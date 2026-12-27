@@ -1,0 +1,68 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mythwood:centaurshroom_death",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:health": {
+        "value": 5000,
+        "max": 5000
+      },
+      "minecraft:explode": {
+        "fuse_length": 60,
+        "fuse_lit": true,
+        "power": 0,
+        "causes_fire": true,
+        "breaks_blocks": false,
+        "fire_affected_by_griefing": true,
+        "destroy_affected_by_griefing": true
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100
+      },
+      "minecraft:spawn_entity": {
+        "entities": [
+          {
+            "min_wait_time": 10,
+            "max_wait_time": 10,
+            "spawn_entity": "mythwood:tier1_experience",
+            "single_use": true,
+            "num_to_spawn": 10
+          }
+        ]
+      },
+      "minecraft:scale": {
+        "value": 1.1
+      },
+      "minecraft:skin_id": {
+        "value": 1
+      },
+      "minecraft:type_family": {
+        "family": ["summon", "minotaur210"]
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:damage_sensor": [
+        {
+          "cause": "all",
+          "deals_damage": false
+        }
+      ]
+    }
+  }
+}

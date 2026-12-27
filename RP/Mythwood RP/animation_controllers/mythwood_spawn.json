@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.210_mythwood_spawn": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [{ "spawn": "query.variant == 20.0" }],
+          "blend_transition": 0.3
+        },
+        "spawn": {
+          "animations": ["spawn"],
+          "transitions": [
+            {
+              "default": "query.all_animations_finished && query.variant != 20.0"
+            }
+          ],
+          "blend_transition": 0.3
+        }
+      }
+    }
+  }
+}

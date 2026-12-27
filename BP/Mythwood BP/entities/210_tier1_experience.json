@@ -1,0 +1,68 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mythwood:tier1_experience",
+      "animations": {
+        "pow": "controller.animation.210_mtier1_experience"
+      },
+      "scripts": {
+        "animate": ["pow"]
+      },
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "exp": {
+        "minecraft:explode": {
+          "fuse_length": 0.5,
+          "fuse_lit": true,
+          "power": 3,
+          "causes_fire": true,
+          "breaks_blocks": true,
+          "fire_affected_by_griefing": true,
+          "destroy_affected_by_griefing": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:experience_reward": {
+        "on_death": "query.last_hit_by_player ? 30 : 30"
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:is_charged": {},
+      "minecraft:health": {
+        "value": 0,
+        "max": 0
+      },
+      "minecraft:type_family": {
+        "family": ["summon"]
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:damage_sensor": [
+        {
+          "cause": "all",
+          "deals_damage": false
+        }
+      ]
+    },
+    "events": {
+      "exp": {
+        "add": {
+          "component_groups": ["exp"]
+        }
+      }
+    }
+  }
+}

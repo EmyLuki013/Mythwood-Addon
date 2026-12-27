@@ -1,0 +1,430 @@
+{
+  "boss_health_panel": {
+    "type": "panel",
+    "size": [182, 20],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "$progress_bar_collection": "boss_bars",
+    "controls": [
+      {
+        "boss_name@boss_name_panel": { "layer": 50 }
+      },
+      {
+        "progress_bar_for_collections@common.progress_bar_for_collections": {
+          "offset": [0, 14]
+        }
+      },
+      //Binding BossName
+      {
+        "centaurshroom_health@centaurshroom_health": {
+          "offset": [0, 4],
+          "layer": 2,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#bossName = '§cCentaurshroom')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "naga_health@naga_health": {
+          "offset": [0, 4],
+          "layer": 2,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#bossName = '§aNaga')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "mobjira_health@mobjira_health": {
+          "offset": [0, 4],
+          "layer": 2,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#bossName = '§uMobjira')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "classic_mobjira_health@classic_mobjira_health": {
+          "offset": [0, 4],
+          "layer": 2,
+          "bindings": [
+            {
+              "binding_name": "#bossName",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#bossName = '§3Mobjira')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#bar_visible",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      },
+      {
+        "binding_name": "#bossName",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      }
+    ]
+  },
+  ///mobjira bossbar panel
+  "mobjira_health": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [182, 20],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = '§uMobjira')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "overlay_mobjira_health@overlay_mobjira_health": {
+          "layer": 3,
+          "keep_ratio": false
+        }
+      },
+      {
+        "empty_mobjira_health@empty_mobjira_health": {
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "filled_mobjira_bossbar@filled_mobjira_bossbar": {
+          "layer": 2,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  //Health Bar
+  "filled_mobjira_bossbar@filled_mobjira_health": {
+    "clip_pixelperfect": true,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  //mobjira BossBar Images
+  "filled_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/filled_mobjira_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/empty_mobjira_bar"
+  },
+  "overlay_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/overlay_mobjira_bar"
+  },
+  ///naga bossbar panel
+  "naga_health": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [182, 20],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = '§aNaga')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "overlay_naga_health@overlay_naga_health": {
+          "layer": 3,
+          "keep_ratio": false
+        }
+      },
+      {
+        "empty_naga_health@empty_naga_health": {
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "filled_naga_bossbar@filled_naga_bossbar": {
+          "layer": 2,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  //Health Bar
+  "filled_naga_bossbar@filled_naga_health": {
+    "clip_pixelperfect": true,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  //naga BossBar Images
+  "filled_naga_health": {
+    "type": "image",
+    "texture": "textures/ui/filled_naga_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_naga_health": {
+    "type": "image",
+    "texture": "textures/ui/empty_naga_bar"
+  },
+  "overlay_naga_health": {
+    "type": "image",
+    "texture": "textures/ui/overlay_naga_bar"
+  },
+  ///centaurshroom bossbar panel
+  "centaurshroom_health": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [182, 20],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = '§cCentaurshroom')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "overlay_centaurshroom_health@overlay_centaurshroom_health": {
+          "layer": 3,
+          "keep_ratio": false
+        }
+      },
+      {
+        "empty_centaurshroom_health@empty_centaurshroom_health": {
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "filled_centaurshroom_bossbar@filled_centaurshroom_bossbar": {
+          "layer": 2,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  //Health Bar
+  "filled_centaurshroom_bossbar@filled_centaurshroom_health": {
+    "clip_pixelperfect": true,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  //centaurshroom BossBar Images
+  "filled_centaurshroom_health": {
+    "type": "image",
+    "texture": "textures/ui/filled_centaurshroom_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_centaurshroom_health": {
+    "type": "image",
+    "texture": "textures/ui/empty_centaurshroom_bar"
+  },
+  "overlay_centaurshroom_health": {
+    "type": "image",
+    "texture": "textures/ui/overlay_centaurshroom_bar"
+  },
+  ///kraken bossbar panel
+  "kraken_health": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [182, 20],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = '§3Kraken')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "empty_centaurshroom_health@empty_kraken_health": {
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "filled_centaurshroom_bossbar@filled_kraken_bossbar": {
+          "layer": 2,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  //Health Bar
+  "filled_kraken_bossbar@filled_kraken_health": {
+    "clip_pixelperfect": true,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  //kraken BossBar Images
+  "filled_kraken_health": {
+    "type": "image",
+    "texture": "textures/ui/filled_kraken_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_kraken_health": {
+    "type": "image",
+    "texture": "textures/ui/empty_kraken_bar"
+  },
+  ///classic mobjira bossbar panel
+  "classic_mobjira_health": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [182, 20],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = '§3Mobjira')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "overlay_classic_mobjira_health@overlay_classic_mobjira_health": {
+          "layer": 3,
+          "keep_ratio": false
+        }
+      },
+      {
+        "empty_classic_mobjira_health@empty_classic_mobjira_health": {
+          "layer": 1,
+          "keep_ratio": false
+        }
+      },
+      {
+        "filled_classic_mobjira_bossbar@filled_classic_mobjira_bossbar": {
+          "layer": 2,
+          "keep_ratio": false
+        }
+      }
+    ]
+  },
+  //Health Bar
+  "filled_classic_mobjira_bossbar@filled_classic_mobjira_health": {
+    "clip_pixelperfect": true,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  //mobjira BossBar Images
+  "filled_classic_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/filled_classic_mobjira_bar",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_classic_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/empty_mobjira_bar"
+  },
+  "overlay_classic_mobjira_health": {
+    "type": "image",
+    "texture": "textures/ui/overlay_classic_mobjira_bar"
+  }
+}

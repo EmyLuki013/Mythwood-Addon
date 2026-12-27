@@ -1,0 +1,81 @@
+{
+  "format_version": "1.8.0",
+  "animation_controllers": {
+    "controller.animation.210_mtier1_experience": {
+      "states": {
+        "default": {
+          "on_entry": ["/spreadplayers ~ ~ 0 15 @s"]
+        }
+      }
+    },
+    "controller.animation.210_naga_angry1": {
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "woah": "query.health <= 600"
+            }
+          ]
+        },
+        "woah": {
+          "on_entry": [
+            "/event entity @s angry",
+            "/particle mythwood:naga_angry",
+            "/summon mythwood:naga_skin"
+          ],
+          "transitions": [
+            {
+              "default": "query.health > 600"
+            }
+          ]
+        }
+      }
+    },
+    "controller.animation.210_naga_angry2": {
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "woah": "query.health <= 450"
+            }
+          ]
+        },
+        "woah": {
+          "on_entry": [
+            "/event entity @s angry2",
+            "/particle mythwood:naga_angry2",
+            "/summon mythwood:naga_skin"
+          ],
+          "transitions": [
+            {
+              "default": "query.health > 450"
+            }
+          ]
+        }
+      }
+    },
+    "controller.animation.210_naga_angry3": {
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "woah": "query.health <= 250"
+            }
+          ]
+        },
+        "woah": {
+          "on_entry": [
+            "/event entity @s angry3",
+            "/particle mythwood:naga_angry3",
+            "/summon mythwood:naga_skin"
+          ],
+          "transitions": [
+            {
+              "default": "query.health > 250"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

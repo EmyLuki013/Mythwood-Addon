@@ -1,0 +1,50 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "mythwood:centaurshroom": {
+        "volume": 10.0,
+        "pitch": [1.0, 1.0],
+        "events": {
+          "spawn": "mob.210_mboss.spawn",
+          "ambient": "mob.210_centaurshroom.idle",
+          "attack": "mob.210_centaurshroom.attack",
+          "step": "mob.210_centaurshroom.step",
+          "hurt": "mob.210_centaurshroom.hurt",
+          "death": "mob.210_centaurshroom.death"
+        }
+      },
+      "mythwood:naga": {
+        "volume": 10.0,
+        "pitch": [1.0, 1.0],
+        "events": {
+          "spawn": "mob.210_mboss.spawn",
+          "ambient": "mob.210_naga.idle",
+          "attack": "mob.210_naga.attack",
+          "step": "mob.silverfish.step",
+          "hurt": "mob.210_naga.hurt",
+          "death": "mob.210_naga.roar"
+        }
+      },
+      "mythwood:minotaur": {
+        "volume": 7.0,
+        "pitch": [1.1, 1.1],
+        "events": {
+          "spawn": "mob.210_mboss.spawn",
+          "ambient": "mob.210_centaurshroom.idle",
+          "attack": "mob.210_centaurshroom.attack",
+          "step": "mob.210_centaurshroom.step",
+          "hurt": "mob.210_centaurshroom.hurt",
+          "death": "mob.210_centaurshroom.death"
+        }
+      },
+      "mythwood:pinguim": {
+        "volume": 1,
+        "pitch": [0.8, 1.2],
+        "events": {
+          "ambient": "mob.penguin.ambient",
+          "hurt": "mob.penguin.hurt"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:centaurshroom",
+      "materials": {
+        "default": "zombie"
+      },
+      "textures": {
+        "default": "textures/entity/210_centaurshroom"
+      },
+      "geometry": {
+        "default": "geometry.210_centaurshroom"
+      },
+      "sound_effects": {
+        "roar": "mob.210_centaurshroom.roar",
+        "cut": "mob.210_centaurshroom.cut",
+        "impact": "mob.210_centaurshroom.impact",
+        "impact2": "mob.210_centaurshroom.impact2"
+      },
+      "particle_effects": {
+        "dust": "mythwood:centaurshroom_dust",
+        "cut": "mythwood:centaurshroom_cut"
+      },
+      "animations": {
+        "controller": "controller.animation.210_mythwood_move",
+        "controller2": "controller.animation.210_mythwood_attack",
+        "controller3": "controller.animation.210_centaurshroom_impact",
+        "controller4": "controller.animation.210_centaurshroom_cut",
+        "controller5": "controller.animation.210_mythwood_spawn",
+        "move": "animation.210_centaurshroom.move",
+        "idle": "animation.210_centaurshroom.idle",
+        "attack": "animation.210_centaurshroom.attack",
+        "impact": "animation.210_centaurshroom.impact",
+        "spawn": "animation.210_centaurshroom.spawn",
+        "cut": "animation.210_centaurshroom.cut"
+      },
+      "scripts": {
+        "animate": [
+          "controller",
+          "idle",
+          "controller2",
+          "controller3",
+          "controller4",
+          "controller5"
+        ]
+      },
+      "spawn_egg": {
+        "texture": "210_centaurshroom_egg"
+      },
+      "render_controllers": ["controller.render.zombie"]
+    }
+  }
+}

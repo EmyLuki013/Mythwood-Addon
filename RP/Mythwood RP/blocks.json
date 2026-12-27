@@ -1,0 +1,132 @@
+{
+  "format_version": "1.21.40",
+  "mythwood:cobrastone": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:cobrastone2",
+      "side": "mythwood:cobrastone",
+      "up": "mythwood:cobrastone2"
+    }
+  },
+  "mythwood:cobrastone_head": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:cobrastone2",
+      "east": "mythwood:cobrastone_head2",
+      "west": "mythwood:cobrastone_head2",
+      "north": "mythwood:cobrastone_head",
+      "south": "mythwood:cobrastone_head",
+      "up": "mythwood:cobrastone_head3"
+    }
+  },
+  "mythwood:cobrastone_pillar": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:cobrastone_pillar2",
+      "side": "mythwood:cobrastone_pillar",
+      "up": "mythwood:cobrastone_pillar2"
+    }
+  },
+  "mythwood:mossy_cobrastone_pillar": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:mossy_cobrastone_pillar2",
+      "side": "mythwood:mossy_cobrastone_pillar",
+      "up": "mythwood:mossy_cobrastone_pillar2"
+    }
+  },
+  "mythwood:cracked_cobrastone_pillar": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:cracked_cobrastone_pillar2",
+      "side": "mythwood:cracked_cobrastone_pillar",
+      "up": "mythwood:cracked_cobrastone_pillar2"
+    }
+  },
+  "mythwood:mazestone": {
+    "sound": "stone",
+    "textures": "mythwood:mazestone"
+  },
+  "mythwood:mazestone_border": {
+    "sound": "stone",
+    "textures": "mythwood:mazestone_border"
+  },
+  "mythwood:chiseled_mazestone": {
+    "sound": "stone",
+    "textures": {
+      "down": "mythwood:polished_mazestone",
+      "side": "mythwood:chiseled_mazestone",
+      "up": "mythwood:polished_mazestone"
+    }
+  },
+  "mythwood:mazestone_brick": {
+    "sound": "stone",
+    "textures": "mythwood:mazestone_brick"
+  },
+  "mythwood:cracked_mazestone_brick": {
+    "sound": "stone",
+    "textures": "mythwood:cracked_mazestone_brick"
+  },
+  "mythwood:mossy_mazestone_brick": {
+    "sound": "stone",
+    "textures": "mythwood:mossy_mazestone_brick"
+  },
+  "mythwood:decorative_mazestone_brick": {
+    "sound": "stone",
+    "textures": "mythwood:decorative_mazestone_brick"
+  },
+  "mythwood:polished_mazestone": {
+    "sound": "stone",
+    "textures": "mythwood:polished_mazestone"
+  },
+  "mythwood:mosaic_mazestone": {
+    "sound": "stone",
+    "textures": "mythwood:mosaic_mazestone"
+  },
+  "mythwood:freezing_ice": {
+    "sound": "glass"
+  },
+  "mythwood:canopy_leaves": {
+    "sound": "grass",
+    "textures": "mythwood:canopy_leaves"
+  },
+  "mythwood:canopy_leaves2": {
+    "sound": "grass",
+    "textures": "mythwood:canopy_leaves2"
+  },
+  "mythwood:canopy_log": {
+    "sound": "wood",
+    "textures": "mythwood:canopy_log"
+  },
+  "mythwood:mazestone_mosaic": {
+    "sound": "stone",
+    "textures": "mythwood:mazestone_mosaic"
+  },
+  "mythwood:mazestone_polished": {
+    "sound": "stone",
+    "textures": "mythwood:mazestone_polished"
+  },
+  "mythwood:ghast_trap": {
+    "sound": "wood"
+  },
+  "mythwood:reappearing": {
+    "sound": "wood",
+    "textures": "mythwood:reappearing"
+  },
+  "mythwood:locked_vanishing": {
+    "sound": "wood",
+    "textures": "mythwood:locked_vanishing"
+  },
+  "mythwood:carminite_builder": {
+    "sound": "wood",
+    "textures": "mythwood:carminite_builder"
+  },
+  "mythwood:carminite_reactor": {
+    "sound": "wood",
+    "textures": "mythwood:carminite_reactor"
+  },
+  "mythwood:encased_towerwood": {
+    "sound": "wood",
+    "textures": "mythwood:encased_towerwood"
+  }
+}

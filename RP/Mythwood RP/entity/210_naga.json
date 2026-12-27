@@ -1,0 +1,59 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:naga",
+      "materials": {
+        "default": "zombie"
+      },
+      "textures": {
+        "default": "textures/entity/210_naga"
+      },
+      "geometry": {
+        "default": "geometry.210_naga"
+      },
+      "sound_effects": {
+        "roar": "mob.210_naga.roar",
+        "shoot": "mob.210_naga.shoot",
+        "bite": "mob.210_naga.bite",
+        "poison": "mob.210_naga.poison"
+      },
+      "particle_effects": {
+        "poison": "mythwood:naga_poison",
+        "grabpoison": "mythwood:naga_grab_poison",
+        "roar": "mythwood:naga_roar"
+      },
+      "animations": {
+        "controller": "controller.animation.210_mythwood_move",
+        "controller2": "controller.animation.210_mythwood_attack",
+        "controller3": "controller.animation.210_naga_poison",
+        "controller4": "controller.animation.210_naga_grab",
+        "controller5": "controller.animation.210_mythwood_spawn",
+        "move": "animation.210_naga.move",
+        "idle": "animation.210_naga.idle",
+        "idle2": "animation.210_naga.idle2",
+        "turn": "animation.210_naga.turn",
+        "attack": "animation.210_naga.attack",
+        "poison": "animation.210_naga.poison",
+        "spawn": "animation.210_naga.spawn",
+        "grab": "animation.210_naga.grab"
+      },
+      "scripts": {
+        "animate": [
+          "controller",
+          "idle",
+          "idle2",
+          "turn",
+          "controller2",
+          "controller3",
+          "controller4",
+          "controller5"
+        ]
+      },
+      "spawn_egg": {
+        "texture": "210_naga_egg"
+      },
+      "render_controllers": ["controller.render.zombie"]
+    }
+  }
+}

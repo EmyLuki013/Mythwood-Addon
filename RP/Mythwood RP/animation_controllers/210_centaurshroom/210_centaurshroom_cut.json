@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.210_centaurshroom_cut": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [{ "cut": "query.variant == 3.0" }],
+          "blend_transition": 0.3
+        },
+        "cut": {
+          "animations": ["cut"],
+          "transitions": [
+            {
+              "default": "query.all_animations_finished && query.variant != 3.0"
+            }
+          ],
+          "blend_transition": 0.3
+        }
+      }
+    }
+  }
+}

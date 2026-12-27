@@ -1,0 +1,29 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.210_centaurshroom.idle": {
+			"loop": true,
+			"animation_length": 10000,
+			"bones": {
+				"hair": {
+					"rotation": ["-math.cos(query.anim_time*80)*3", 0, 0]
+				},
+				"body2": {
+					"rotation": ["-math.cos(query.anim_time*80)*4", 0, 0]
+				},
+				"leftArm": {
+					"rotation": ["-math.cos(query.anim_time*70)*2", 0, 0]
+				},
+				"rightArm": {
+					"rotation": ["-math.cos(query.anim_time*60)*3", 0, 0]
+				},
+				"head": {
+					"rotation": ["query.target_x_rotation*0.4-math.sin(query.anim_time*80)*5", "query.target_y_rotation*0.6", 0]
+				},
+				"tail": {
+					"rotation": ["10-math.cos(query.anim_time*80)*3", 0, "math.cos(query.anim_time*100)*4"]
+				}
+			}
+		}
+	}
+}

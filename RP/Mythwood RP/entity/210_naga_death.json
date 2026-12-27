@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:naga_death",
+      "materials": {
+        "default": "zombie"
+      },
+      "textures": {
+        "default": "textures/entity/210_naga"
+      },
+      "geometry": {
+        "default": "geometry.210_naga"
+      },
+      "animations": {
+        "idle": "animation.210_naga.death"
+      },
+      "scripts": {
+		     "animate": [
+		        "idle"
+		      ]
+	     },
+      "spawn_egg": {
+        "texture": "210_naga_egg"
+      },
+      "render_controllers": [ 
+        "controller.render.zombie"
+      ]
+    }
+  }
+}

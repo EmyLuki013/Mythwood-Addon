@@ -1,0 +1,72 @@
+{
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "210_minotaur_egg": {
+      "textures": "textures/items/210_minotaur_egg"
+    },
+    "210_centaurshroom_egg": {
+      "textures": "textures/items/210_centaurshroom_egg"
+    },
+    "210_naga_egg": {
+      "textures": "textures/items/210_naga_egg"
+    },
+    "mythwood:tri_bow": {
+      "textures": "textures/items/bow/tri/tri_bow_standby"
+    },
+    "mythwood:seeker_bow": {
+      "textures": "textures/items/bow/seeker/seeker_bow_standby"
+    },
+    "mythwood:ender_bow": {
+      "textures": "textures/items/bow/ender/ender_bow_standby"
+    },
+    "mythwood:ice_bow": {
+      "textures": "textures/items/bow/ice/ice_bow_standby"
+    },
+    "mythwood:penguim_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/pinguim_spawn_egg"
+    },
+    "mythwood:minshroom_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/minoshroom_spawn_egg"
+    },
+    "mythwood:fiery_ingot": {
+      "textures": "textures/items/ores/fiery_ingot"
+    },
+    "mythwood:fiery_sword": {
+      "textures": "textures/items/weapons/fiery_sword"
+    },
+    "mythwood:fiery_helmet": {
+      "textures": "textures/items/armor/fiery/fiery_helmet"
+    },
+    "mythwood:fiery_chestplate": {
+      "textures": "textures/items/armor/fiery/fiery_chestplate"
+    },
+    "mythwood:fiery_leggings": {
+      "textures": "textures/items/armor/fiery/fiery_leggings"
+    },
+    "mythwood:fiery_boots": {
+      "textures": "textures/items/armor/fiery/fiery_boots"
+    },
+    "mythwood:steeleaf": {
+      "textures": "textures/items/steeleaf"
+    },
+    "mythwood:knightmetal_ingot": {
+      "textures": "textures/items/ores/knightmetal_ingot"
+    },
+    "mythwood:ironwood_ingot": {
+      "textures": "textures/items/ores/ironwood_ingot"
+    },
+    "mythwood:steeleaf_sword": {
+      "textures": "textures/items/weapons/steeleaf_sword"
+    },
+    "mythwood:knightly_sword": {
+      "textures": "textures/items/weapons/knightly_sword"
+    },
+    "mythwood:glass_sword": {
+      "textures": "textures/items/weapons/glass_sword"
+    },
+    "mythwood:ironwood_sword": {
+      "textures": "textures/items/weapons/ironwood_sword"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+pack.name=Mythwood Addon RP (Preview 0.2)
+pack.description=A remake of Twilight Forest for bedrock!
+
+# ===== Entities & Spawn Eggs =====
+entity.mythwood:minotaur.name=Minotaur
+item.spawn_egg.entity.mythwood:minotaur.name=Spawn Minotaur
+entity.mythwood:centaurshroom.name=Centaurshroom
+item.spawn_egg.entity.mythwood:centaurshroom.name=Spawn Centaurshroom
+entity.mythwood:naga.name=Naga
+item.spawn_egg.entity.mythwood:naga.name=Spawn Naga
+entity.mythwood:naga_skin.name=Naga Skin
+entity.mythwood:hydra.name=Hydra
+item.spawn_egg.entity.mythwood:hydra.name=Spawn Hydra
+entity.mythwood:lich.name=Lich
+item.spawn_egg.entity.mythwood:lich.name=Spawn Lich
+entity.mythwood:ice_queen.name=Ice Queen
+item.spawn_egg.entity.mythwood:ice_queen.name=Spawn Ice Queen
+entity.mythwood:pinguim.name=Pinguim
+item.spawn_egg.entity.mythwood:pinguim.name=Spawn Pinguim
+entity.mythwood:yeti.name=Yeti
+item.spawn_egg.entity.mythwood:yeti.name=Spawn Yeti
+entity.mythwood:ice_giant.name=Ice Giant
+item.spawn_egg.entity.mythwood:ice_giant.name=Spawn Ice Giant
+entity.mythwood:minoshroom.name=Minoshroom
+item.spawn_egg.entity.mythwood:minoshroom.name=Spawn Minoshroom
+
+# ===== Entities: Arrows =====
+entity.mythwood:ender_arrow.name=Ender Arrow
+entity.mythwood:ice_arrow.name=Ice Arrow
+entity.mythwood:seeker_arrow.name=Seeker Arrow
+entity.mythwood:tri_arrow.name=Tri-Arrow
+
+# ===== Items: Bows & Arrows =====
+item.mythwood:tri_bow=Tri-bow
+item.mythwood:seeker_bow=Seeker Bow
+item.mythwood:ender_bow=Ender Bow
+item.mythwood:ice_bow=Ice Bow
+item.mythwood:ender_arrow=Ender Arrow
+item.mythwood:ice_arrow=Ice Arrow
+item.mythwood:seeker_arrow=Seeker Arrow
+item.mythwood:tri_arrow=Tri-Arrow
+
+# ===== Items: Materials =====
+item.mythwood:steeleaf=Steeleaf
+item.mythwood:knightmetal_ingot=Knightmetal Ingot
+item.mythwood:ironwood_ingot=Ironwood Ingot
+item.mythwood:fiery_ingot=Fiery Ingot
+
+# ===== Items: Armor =====
+item.mythwood:fiery_helmet=Fiery Helmet
+item.mythwood:fiery_chestplate=Fiery Chestplate
+item.mythwood:fiery_leggings=Fiery Leggings
+item.mythwood:fiery_boots=Fiery Boots
+
+# ===== Items: Swords =====
+item.mythwood:fiery_sword=Fiery Sword
+item.mythwood:steeleaf_sword=Steeleaf Sword
+item.mythwood:knightly_sword=Knightly Sword
+item.mythwood:glass_sword=Glass Sword
+item.mythwood:ironwood_sword=Ironwood Sword
+
+# ===== Blocks: Mazestone =====
+tile.mythwood:mazestone.name=Mazestone
+tile.mythwood:mazestone_border.name=Mazestone Border
+tile.mythwood:chiseled_mazestone.name=Chiseled Mazestone
+tile.mythwood:mazestone_brick.name=Mazestone Brick
+tile.mythwood:cracked_mazestone_brick.name=Cracked Mazestone Brick
+tile.mythwood:mossy_mazestone_brick.name=Mossy Mazestone Brick
+tile.mythwood:decorative_mazestone_brick.name=Decorative Mazestone Brick
+tile.mythwood:polished_mazestone.name=Polished Mazestone
+tile.mythwood:mosaic_mazestone.name=Mosaic Mazestone
+tile.mythwood:mazestone_mosaic.name=Mazestone Mosaic
+tile.mythwood:mazestone_polished.name=Mazestone Polished
+
+# ===== Blocks: Cobrastone =====
+tile.mythwood:cobrastone.name=Cobrastone
+tile.mythwood:cobrastone_pillar.name=Cobrastone Pillar
+tile.mythwood:cracked_cobrastone_pillar.name=Cracked Cobrastone Pillar
+tile.mythwood:mossy_cobrastone_pillar.name=Mossy Cobrastone Pillar
+tile.mythwood:cobrastone_head.name=Cobrastone Head
+
+# ===== Blocks: Canopy =====
+tile.mythwood:canopy_leaves.name=Canopy Leaves
+tile.mythwood:canopy_leaves2.name=Canopy Leaves 2
+tile.mythwood:canopy_log.name=Canopy Log
+
+# ===== Blocks: Redstone / Mechanisms =====
+tile.mythwood:ghast_trap.name=Ghast Trap
+tile.mythwood:reappearing.name=Reappearing
+tile.mythwood:locked_vanishing.name=Locked Vanishing
+tile.mythwood:carminite_builder.name=Carminite Builder
+tile.mythwood:carminite_reactor.name=Carminite Reactor
+tile.mythwood:encased_towerwood.name=Encased Towerwood
+tile.mythwood:freezing_ice.name=Freezing Ice

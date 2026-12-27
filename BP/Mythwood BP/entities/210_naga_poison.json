@@ -1,0 +1,110 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mythwood:naga_poison",
+      "animations": {
+        "angry": "animation.210_naga_poison"
+      },
+      "scripts": {
+        "animate": ["angry"]
+      },
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "runtime_identifier": "minecraft:snowball"
+    },
+    "component_groups": {
+      "minecraft:exploding": {
+        "minecraft:explode": {
+          "fuse_length": 0,
+          "fuse_lit": true,
+          "power": 1,
+          "causes_fire": true,
+          "breaks_blocks": true,
+          "fire_affected_by_griefing": true,
+          "destroy_affected_by_griefing": true
+        }
+      }
+    },
+
+    "components": {
+      "minecraft:type_family": {
+        "family": ["naga210", "summon"]
+      },
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:area_attack": {
+        "damage_range": 8,
+        "damage_per_tick": 35,
+        "damage_cooldown": 0,
+        "cause": "entity_attack",
+        "entity_filter": {
+          "any_of": [
+            {
+              "test": "is_family",
+              "subject": "other",
+              "operator": "!=",
+              "value": "naga210"
+            }
+          ]
+        }
+      },
+      "minecraft:tick_world": {
+        "never_despawn": true
+      },
+      "minecraft:explode": {
+        "fuse_length": 1,
+        "fuse_lit": true,
+        "power": 4,
+        "causes_fire": false,
+        "breaks_blocks": true,
+        "fire_affected_by_griefing": true,
+        "destroy_affected_by_griefing": true
+      },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 32,
+            "knockback": true,
+            "catch_fire": false
+          },
+          /*      "spawn_chance": {
+            "first_spawn_chance": 1,
+            "second_spawn_chance": 9999,
+            "first_spawn_count": 1,
+            "second_spawn_count": 1,
+            "spawn_baby": true,
+            "spawn_definition": "minecraft:lightning_bolt"
+          },*/
+          "definition_event": {
+            "affect_projectile": true,
+            "event_trigger": {
+              "event": "minecraft:explode",
+              "target": "self"
+            }
+          }
+        },
+        "power": 2,
+        "gravity": 0.06,
+        "uncertainty_base": 45,
+        "liquid_inertia": 1,
+        "offset": [0, 10, 0]
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "minecraft:explode": {
+        "add": {
+          "component_groups": ["minecraft:exploding"]
+        }
+      }
+    }
+  }
+}

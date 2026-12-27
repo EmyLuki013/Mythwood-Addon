@@ -1,7 +1,4 @@
-Desktop.ini    
-.DS_Store 
-!.bridge/
-.bridge/*
-!.bridge/compiler/
-!.bridge/extensions
-builds
+node_modules
+__pycache__
+*.mcaddon
+.build_cache.json

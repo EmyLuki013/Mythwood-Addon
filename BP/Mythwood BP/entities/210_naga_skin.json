@@ -1,0 +1,115 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mythwood:naga_skin",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "exp": {
+        "minecraft:transformation": {
+          "into": "mythwood:naga_skin"
+        }
+      }
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:health": {
+        "value": 8,
+        "max": 8
+      },
+      "minecraft:custom_hit_test": {
+        "hitboxes": [
+          {
+            "width": 8,
+            "height": 6,
+            "pivot": [0, 3, 0]
+          }
+        ]
+      },
+      "minecraft:explode": {
+        "fuse_length": 15,
+        "fuse_lit": true,
+        "power": 0,
+        "causes_fire": true,
+        "breaks_blocks": false,
+        "fire_affected_by_griefing": true,
+        "destroy_affected_by_griefing": true
+      },
+      "minecraft:timer": {
+        "time": 0,
+        "looping": false,
+        "time_down_event": {
+          "event": "charge"
+        }
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/naga_scale.json"
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100
+      },
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:skin_id": {
+        "value": 1
+      },
+      "minecraft:type_family": {
+        "family": ["naga210", "monster"]
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "on_damage": {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "naga210"
+              }
+            },
+            "deals_damage": false
+          },
+          {
+            "cause": "all",
+            "deals_damage": true
+          }
+        ]
+      }
+    },
+    "events": {
+      "exp": {
+        "add": {
+          "component_groups": ["exp"]
+        }
+      },
+      "charge": {
+        "add": {
+          "component_groups": ["charge"]
+        }
+      },
+      "discharge": {
+        "remove": {
+          "component_groups": ["charge"]
+        },
+        "add": {
+          "component_groups": ["discharge"]
+        }
+      }
+    }
+  }
+}

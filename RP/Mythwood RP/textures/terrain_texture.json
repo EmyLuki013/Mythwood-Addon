@@ -1,0 +1,101 @@
+{
+  "num_mip_levels": 4,
+  "padding": 8,
+  "resource_pack_name": "Mythwood",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "mythwood:mazestone": {
+      "textures": "textures/blocks/nature/mazestone"
+    },
+    "mythwood:mazestone_border": {
+      "textures": "textures/blocks/nature/mazestone_border"
+    },
+    "mythwood:chiseled_mazestone": {
+      "textures": "textures/blocks/nature/chiseled_mazestone"
+    },
+    "mythwood:decorative_mazestone_brick": {
+      "textures": "textures/blocks/nature/decorative_mazestone_brick"
+    },
+    "mythwood:mossy_mazestone_brick": {
+      "textures": "textures/blocks/nature/mossy_mazestone_brick"
+    },
+    "mythwood:mazestone_brick": {
+      "textures": "textures/blocks/nature/mazestone_brick"
+    },
+    "mythwood:cracked_mazestone_brick": {
+      "textures": "textures/blocks/nature/cracked_mazestone_brick"
+    },
+    "mythwood:polished_mazestone": {
+      "textures": "textures/blocks/nature/polished_mazestone"
+    },
+    "mythwood:mosaic_mazestone": {
+      "textures": "textures/blocks/nature/mosaic_mazestone"
+    },
+    "mythwood:cobrastone": {
+      "textures": "textures/blocks/nature/cobrastone"
+    },
+    "mythwood:cobrastone2": {
+      "textures": "textures/blocks/nature/cobrastone2"
+    },
+    "mythwood:cobrastone_head": {
+      "textures": "textures/blocks/nature/cobrastone_head"
+    },
+    "mythwood:cobrastone_head2": {
+      "textures": "textures/blocks/nature/cobrastone_head2"
+    },
+    "mythwood:cobrastone_head3": {
+      "textures": "textures/blocks/nature/cobrastone_head3"
+    },
+    "mythwood:cobrastone_pillar": {
+      "textures": "textures/blocks/nature/cobrastone_pillar"
+    },
+    "mythwood:cobrastone_pillar2": {
+      "textures": "textures/blocks/nature/cobrastone_pillar2"
+    },
+    "mythwood:cracked_cobrastone_pillar": {
+      "textures": "textures/blocks/nature/cracked_cobrastone_pillar"
+    },
+    "mythwood:cracked_cobrastone_pillar2": {
+      "textures": "textures/blocks/nature/cracked_cobrastone_pillar2"
+    },
+    "mythwood:mossy_cobrastone_pillar": {
+      "textures": "textures/blocks/nature/mossy_cobrastone_pillar"
+    },
+    "mythwood:mossy_cobrastone_pillar2": {
+      "textures": "textures/blocks/nature/mossy_cobrastone_pillar2"
+    },
+    "mythwood:canopy_leaves": {
+      "textures": "textures/blocks/nature/canopy_leaves"
+    },
+    "mythwood:canopy_leaves2": {
+      "textures": "textures/blocks/nature/canopy_leaves2"
+    },
+    "mythwood:canopy_log": {
+      "textures": "textures/blocks/nature/canopy_log"
+    },
+    "mythwood:canopy_log_top": {
+      "textures": "textures/blocks/nature/canopy_log_top"
+    },
+    "mythwood:ghast_trap": {
+      "textures": "textures/blocks/redstone/ghast_trap_side"
+    },
+    "mythwood:reappearing": {
+      "textures": "textures/blocks/redstone/reappearing"
+    },
+    "mythwood:locked_vanishing": {
+      "textures": "textures/blocks/redstone/locked_vanishing"
+    },
+    "mythwood:carminite_builder": {
+      "textures": "textures/blocks/redstone/carminite_builder"
+    },
+    "mythwood:carminite_reactor": {
+      "textures": "textures/blocks/redstone/carminite_reactor"
+    },
+    "mythwood:encased_towerwood": {
+      "textures": "textures/blocks/redstone/encased_towerwood"
+    },
+    "mythwood:encased_top": {
+      "textures": "textures/blocks/redstone/encassed_top"
+    }
+  }
+}

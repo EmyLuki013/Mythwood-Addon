@@ -1,0 +1,117 @@
+{
+  "mob.210_centaurshroom.step": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": ["sounds/mob/210_centaurshroom/step"]
+  },
+  "mob.210_centaurshroom.death": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": ["sounds/mob/210_centaurshroom/death"]
+  },
+  "mob.210_mboss.spawn": {
+    "category": "neutral",
+    "min_distance": 20.0,
+    "sounds": ["sounds/mob/210_mboss_spawn"]
+  },
+  "mob.210_centaurshroom.idle": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": [
+      "sounds/mob/210_centaurshroom/idle",
+      "sounds/mob/210_centaurshroom/idle2",
+      "sounds/mob/210_centaurshroom/idle3",
+      "sounds/mob/210_centaurshroom/idle4"
+    ]
+  },
+  "mob.210_centaurshroom.hurt": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": [
+      "sounds/mob/210_centaurshroom/hurt",
+      "sounds/mob/210_centaurshroom/hurt2"
+    ]
+  },
+  "mob.210_centaurshroom.attack": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": ["sounds/mob/210_centaurshroom/attack"]
+  },
+  "mob.210_centaurshroom.roar": {
+    "category": "neutral",
+    "min_distance": 9.0,
+    "sounds": ["sounds/mob/210_centaurshroom/roar"]
+  },
+  "mob.210_centaurshroom.impact": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": ["sounds/mob/210_centaurshroom/impact"]
+  },
+  "mob.210_centaurshroom.impact2": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": ["sounds/mob/210_centaurshroom/impact2"]
+  },
+  "mob.210_centaurshroom.cut": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": [
+      {
+        "name": "sounds/mob/210_centaurshroom/cut",
+        "volume": 3
+      }
+    ]
+  },
+  "mob.210_naga.idle": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": ["sounds/mob/210_naga/idle", "sounds/mob/210_naga/idle2"]
+  },
+  "mob.210_naga.poison": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": [
+      {
+        "name": "sounds/mob/210_naga/poison",
+        "volume": 2
+      }
+    ]
+  },
+  "mob.210_naga.attack": {
+    "category": "neutral",
+    "min_distance": 6.0,
+    "sounds": ["sounds/mob/210_naga/attack"]
+  },
+  "mob.210_naga.roar": {
+    "category": "neutral",
+    "min_distance": 9.0,
+    "sounds": ["sounds/mob/210_naga/roar"]
+  },
+  "mob.210_naga.shoot": {
+    "category": "neutral",
+    "min_distance": 8.0,
+    "sounds": ["sounds/mob/210_naga/shoot"]
+  },
+  "mob.210_naga.bite": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": ["sounds/mob/210_naga/bite"]
+  },
+  "mob.210_naga.hurt": {
+    "category": "neutral",
+    "min_distance": 5.0,
+    "sounds": ["sounds/mob/210_naga/hurt", "sounds/mob/210_naga/hurt2"]
+  },
+  "mob.penguin.ambient": {
+    "category": "neutral",
+    "sounds": ["sounds/mob/penguin/ambient"]
+  },
+  "mob.penguin.hurt": {
+    "category": "neutral",
+    "sounds": ["sounds/mob/penguin/hurt"]
+  },
+  "random.freezing": {
+    "category": "neutral",
+    "sounds": ["sounds/random/freezing"]
+  }
+}

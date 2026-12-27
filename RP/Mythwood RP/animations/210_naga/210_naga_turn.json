@@ -1,0 +1,35 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+  "animation.210_naga.turn": {
+  "loop": true,
+  "bones": {
+    "neck0": {
+      "rotation": [0, "v.f1 = math.lerp(v.f1 ?? 0, math.clamp(query.yaw_speed * 0.15, -35, 35), 0.1); return v.f1;", 0]
+    },
+    "bone1": {
+      "rotation": [0, "v.f2 = math.lerp(v.f2 ?? 0, v.f1, 0.08); return v.f2;", 0]
+    },
+    "neck1": {
+      "rotation": [0, "v.f3 = math.lerp(v.f3 ?? 0, v.f2, 0.06); return v.f3;", 0]
+    },
+    "neck2": {
+      "rotation": [0, "v.f4 = math.lerp(v.f4 ?? 0, v.f3, 0.04); return v.f4;", 0]
+    },
+    "head": {
+      "rotation": [0, "v.f5 = math.lerp(v.f5 ?? 0, v.f4, 0.02); return v.f5;", 0]
+    },
+    "back": {
+      "rotation": [0, "v.t1 = math.lerp(v.t1 ?? 0, math.clamp(-query.yaw_speed * 0.15, -35, 35), 0.1); return v.t1;", 0]
+    },
+    "bone6": {
+      "rotation": [0, "v.t2 = math.lerp(v.t2 ?? 0, v.t1, 0.08); return v.t2;", 0]
+    },
+    "bone5": {
+      "rotation": [0, "v.t3 = math.lerp(v.t3 ?? 0, v.t2, 0.06); return v.t3;", 0]
+       }
+     }
+   }
+		}
+	}
+}

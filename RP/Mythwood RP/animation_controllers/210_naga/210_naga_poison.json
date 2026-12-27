@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.210_naga_poison": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [{ "poison": "query.variant == 2.0" }],
+          "blend_transition": 0.3
+        },
+        "poison": {
+          "animations": ["poison"],
+          "transitions": [
+            {
+              "default": "query.all_animations_finished && query.variant != 2.0"
+            }
+          ],
+          "blend_transition": 0.3
+        }
+      }
+    }
+  }
+}

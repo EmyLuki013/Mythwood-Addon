@@ -1,7 +1,7 @@
 import { world, system } from "@minecraft/server";
 
 system.beforeEvents.startup.subscribe(e => {
-    e.blockComponentRegistry.registerCustomComponent('myth:freezing_ice', {
+    e.blockComponentRegistry.registerCustomComponent('mythwood:freezing_ice', {
         onTick: e => {
             const dim = e.dimension;
             const loc = e.block.location;

@@ -9,7 +9,7 @@
       "runtime_identifier": "snowball"
     },
     "component_groups": {
-      "myth:despawn": {
+      "mythwood:despawn": {
         "minecraft:instant_despawn": {}
       }
     },

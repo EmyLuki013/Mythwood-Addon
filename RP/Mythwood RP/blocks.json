@@ -90,21 +90,9 @@
     "sound": "grass",
     "textures": "mythwood:canopy_leaves"
   },
-  "mythwood:canopy_leaves2": {
-    "sound": "grass",
-    "textures": "mythwood:canopy_leaves2"
-  },
   "mythwood:canopy_log": {
     "sound": "wood",
     "textures": "mythwood:canopy_log"
-  },
-  "mythwood:mazestone_mosaic": {
-    "sound": "stone",
-    "textures": "mythwood:mazestone_mosaic"
-  },
-  "mythwood:mazestone_polished": {
-    "sound": "stone",
-    "textures": "mythwood:mazestone_polished"
   },
   "mythwood:ghast_trap": {
     "sound": "wood"

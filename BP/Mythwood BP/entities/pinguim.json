@@ -45,8 +45,8 @@
           "require_tame": false,
           "breed_items": "salmon",
           "breeds_with": {
-            "mate_type": "myth:pinguim",
-            "baby_type": "myth:pinguim",
+            "mate_type": "mythwood:pinguim",
+            "baby_type": "mythwood:pinguim",
             "breed_event": {
               "event": "minecraft:entity_born",
               "target": "baby"

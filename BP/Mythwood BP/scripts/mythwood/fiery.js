@@ -1,14 +1,14 @@
-import { world } from '@minecraft/server';
+import { world, EquipmentSlot } from '@minecraft/server';
 
 world.afterEvents.entityHitEntity.subscribe(e => {
     try {
         const atacante = e.damagingEntity;
         const atacado = e.hitEntity;
 
-        if (getHandItem(atacante)?.typeId === 'myth:fiery_sword') {
+        if (getHandItem(atacante)?.typeId === 'mythwood:fiery_sword') {
             atacado.setOnFire(10);
         }
-        else if (detectFullArmor(atacado, 'myth:fiery')) {
+        else if (detectFullArmor(atacado, 'mythwood:fiery')) {
             atacante.setOnFire(10);
         }
     } catch (e) {
@@ -18,12 +18,13 @@ world.afterEvents.entityHitEntity.subscribe(e => {
 
 function getHandItem(player, slot = 'Mainhand') {
     const equippable = player.getComponent('minecraft:equippable');
-    return equippable.getEquipment(slot);
+    return equippable?.getEquipment(slot);
 }
 
 function detectFullArmor(source, armorName) {
     const equippable = source.getComponent("minecraft:equippable");
 
+    if (!equippable) return false;
     const head = equippable.getEquipmentSlot(EquipmentSlot.Head);
     if (!head.hasItem()) return;
     const chest = equippable.getEquipmentSlot(EquipmentSlot.Chest);

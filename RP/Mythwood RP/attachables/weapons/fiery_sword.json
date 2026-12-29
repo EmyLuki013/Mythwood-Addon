@@ -2,7 +2,7 @@
   "format_version": "1.20.0",
   "minecraft:attachable": {
     "description": {
-      "identifier": ":fiery_sword",
+      "identifier": "mythwood:fiery_sword",
       "materials": {
         "default": "entity"
       },

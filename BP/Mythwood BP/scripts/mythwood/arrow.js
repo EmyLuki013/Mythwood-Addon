@@ -4,13 +4,14 @@ import * as Vector3 from "./vector3.js";
 world.afterEvents.projectileHitEntity.subscribe(e => {
     try {
         const arrow = e.projectile;
-        const hitEntity = e.getEntityHit().entity;
+        const hitEntity = e.getEntityHit()?.entity;
+        if (!hitEntity) return;
         const l = hitEntity.location;
 
         //ICE ARROW
-        if (arrow.typeId === 'myth:ice_arrow') {
+        if (arrow.typeId === 'mythwood:ice_arrow') {
             hitEntity.addEffect('minecraft:slow_falling', 200, { showParticles: false, amplifier: 255 });
-            hitEntity.runCommand(`execute positioned ${l.x} ${l.y} ${l.z} run fill ~~~ ~~1~ myth:freezing_ice`)
+            hitEntity.runCommand(`execute positioned ${l.x} ${l.y} ${l.z} run fill ~~~ ~~1~ mythwood:freezing_ice`)
         }
     } catch (e) {
         console.warn(e);
@@ -20,18 +21,19 @@ world.afterEvents.projectileHitEntity.subscribe(e => {
 world.afterEvents.entityHitEntity.subscribe(e => {
     const causer = e.damagingEntity;
 
-    if (causer.typeId === 'myth:seeker_arrow') {
-        causer.triggerEvent('myth:despawn');
+    if (causer.typeId === 'mythwood:seeker_arrow') {
+        causer.triggerEvent('mythwood:despawn');
     }
 })
 
 world.afterEvents.projectileHitEntity.subscribe(e => {
     const player = e.source;
     const proj = e.projectile;
-    const hitEntity = e.getEntityHit().entity;
+    const hitEntity = e.getEntityHit()?.entity;
+    if (!hitEntity) return;
     const dim = e.dimension;
 
-    if (proj.typeId === 'myth:ender_arrow') {
+    if (proj.typeId === 'mythwood:ender_arrow') {
         const playerLoc = player.location;
         const hitLoc = hitEntity.location;
         player.tryTeleport(hitLoc);
@@ -47,11 +49,11 @@ world.afterEvents.itemStopUse.subscribe(e => {
     const player = e.source;
     const item = e.itemStack;
 
-    if (item.typeId === 'myth:tri_bow') {
+    if (item.typeId === 'mythwood:tri_bow') {
         const offset = { x: 0, y: 0 + 1, z: 0 };
         const offset2 = { x: 0, y: 0 - 1, z: 0 };
-        shootEntityFromPlayer('myth:tri_arrow', player, offset);
-        shootEntityFromPlayer('myth:tri_arrow', player, offset2);
+        shootEntityFromPlayer('mythwood:tri_arrow', player, offset);
+        shootEntityFromPlayer('mythwood:tri_arrow', player, offset2);
     }
 })
 

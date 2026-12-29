@@ -15,7 +15,7 @@
 			21,
 			120
 		],
-		"uuid": "8bb10968-c9d5-48ba-9b83-8a2dff37154d",
+		"uuid": "92dd1aea-59e9-4174-9a61-b29d179867ea",
 		"version": [
 			1,
 			0,
@@ -25,7 +25,7 @@
 	"modules": [
 		{
 			"type": "data",
-			"uuid": "19c80449-b1bd-4457-851e-c5c78a579e8a",
+			"uuid": "61e4a5b0-6253-5a98-8bc3-5457ec9c618d",
 			"version": [
 				1,
 				0,
@@ -35,7 +35,7 @@
 		{
 			"type": "script",
 			"language": "javascript",
-			"uuid": "59a1e6b4-889c-419c-ac41-8a3f67081974",
+			"uuid": "f4c69b9c-5ed3-4c97-92ea-95f6d2f482bd",
 			"entry": "scripts/mythwood/main.js",
 			"version": [
 				1,
@@ -46,7 +46,7 @@
 	],
 	"dependencies": [
 		{
-			"uuid": "64bc17df-6fd0-4657-8395-a36cec5546ab",
+			"uuid": "93e24c5b-cf68-8d26-8577-401593b28503",
 			"version": [
 				1,
 				0,
@@ -55,7 +55,7 @@
 		},
 		{
 			"module_name": "@minecraft/server",
-			"version": "2.1.0"
+			"version": "2.9.0"
 		}
 	]
 }

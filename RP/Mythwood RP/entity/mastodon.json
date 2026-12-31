@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:mastodon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/mastodon",
+        "saddled": "textures/entity/mastodon_saddled"
+      },
+      "geometry": {
+        "default": "geometry.mastodon"
+      },
+      "render_controllers": ["controller.render.mastodon"],
+      "spawn_egg": {
+        "texture": "mythwood:mastodon_spawn_egg"
+      },
+      "animations": {
+        "controller_move": "controller.animation.mastodon_move",
+        "controller_attack": "controller.animation.mastodon_attack",
+        "idle": "animation.mastodon.idle",
+        "walk": "animation.mastodon.walk",
+        "run": "animation.mastodon.run",
+        "attack": "animation.mastodon.attack",
+        "sniff": "animation.mastodon.sniff",
+        "eat": "animation.mastodon.eat"
+      },
+      "scripts": {
+        "animate": ["controller_move", "controller_attack"]
+      }
+    }
+  }
+}

@@ -32,6 +32,9 @@
     "mythwood:moose_spawn_egg": {
       "textures": "textures/items/spawn_eggs/moose_spawn_egg"
     },
+    "mythwood:mastodon_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/mastodon_spawn_egg"
+    },
     "mythwood:minshroom_spawn_egg": {
       "textures": "textures/items/spawn_eggs/minoshroom_spawn_egg"
     },

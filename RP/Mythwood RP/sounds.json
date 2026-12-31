@@ -64,6 +64,16 @@
           "hurt": "mob.cow.hurt",
           "death": "mob.cow.death"
         }
+      },
+      "mythwood:mastodon": {
+        "volume": 1.5,
+        "pitch": [0.5, 0.7],
+        "events": {
+          "ambient": "mob.cow.ambient",
+          "step": "mob.cow.step",
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.death"
+        }
       }
     }
   }

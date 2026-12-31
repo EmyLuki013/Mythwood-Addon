@@ -31,6 +31,10 @@ entity.mythwood:mastodon.name=Mastodon
 item.spawn_egg.entity.mythwood:mastodon.name=Spawn Mastodon
 entity.mythwood:squirrel.name=Squirrel
 item.spawn_egg.entity.mythwood:squirrel.name=Spawn Squirrel
+entity.mythwood:giant_miner.name=Giant Miner
+item.spawn_egg.entity.mythwood:giant_miner.name=Spawn Giant Miner
+entity.mythwood:giant_warrior.name=Giant Warrior
+item.spawn_egg.entity.mythwood:giant_warrior.name=Spawn Giant Warrior
 
 # ===== Entities: Arrows =====
 entity.mythwood:ender_arrow.name=Ender Arrow

@@ -14,8 +14,7 @@
       },
       "render_controllers": ["controller.render.yeti"],
       "spawn_egg": {
-        "base_color": "#7F7F7F",
-        "overlay_color": "#FFFFFF"
+        "texture": "mythwood:yeti_spawn_egg"
       },
       "animations": {
         "idle": "animation.yeti.idle",

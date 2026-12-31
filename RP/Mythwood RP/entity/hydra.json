@@ -14,8 +14,7 @@
       },
       "render_controllers": ["controller.render.hydra"],
       "spawn_egg": {
-        "base_color": "#1B5AA7",
-        "overlay_color": "#096E67"
+        "texture": "mythwood:hydra_spawn_egg"
       },
       "animations": {
         "attack": "animation.hydra.attack",

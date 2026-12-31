@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:giant_miner",
+      "enable_attachables": true,
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/giant_miner"
+      },
+      "geometry": {
+        "default": "geometry.giant_miner"
+      },
+      "render_controllers": [
+        "controller.render.giant_miner"
+      ],
+      "spawn_egg": {
+        "base_color": "#8B5A2B",
+        "overlay_color": "#D9A441"
+      },
+      "animations": {
+        "idle": "animation.giant.idle",
+        "walk": "animation.giant.walk",
+        "attack": "animation.giant.attack"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed >= 0.01"
+          },
+          {
+            "idle": "query.modified_move_speed < 0.01"
+          },
+          {
+            "attack": "query.is_delayed_attacking"
+          }
+        ]
+      }
+    }
+  }
+}

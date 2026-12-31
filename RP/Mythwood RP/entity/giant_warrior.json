@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:giant_warrior",
+      "enable_attachables": true,
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/giant_warrior"
+      },
+      "geometry": {
+        "default": "geometry.giant_warrior"
+      },
+      "render_controllers": [
+        "controller.render.giant_warrior"
+      ],
+      "spawn_egg": {
+        "base_color": "#6E7B8B",
+        "overlay_color": "#C0C8D0"
+      },
+      "animations": {
+        "idle": "animation.giant.idle",
+        "walk": "animation.giant.walk",
+        "attack": "animation.giant.attack"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed >= 0.01"
+          },
+          {
+            "idle": "query.modified_move_speed < 0.01"
+          },
+          {
+            "attack": "query.is_delayed_attacking"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -35,6 +35,12 @@
     "mythwood:squirrel_spawn_egg": {
       "textures": "textures/items/spawn_eggs/squirrel_spawn_egg"
     },
+    "mythwood:yeti_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/yeti_spawn_egg"
+    },
+    "mythwood:hydra_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/hydra_spawn_egg"
+    },
     "mythwood:ice_giant_spawn_egg": {
       "textures": "textures/items/spawn_eggs/ice_giant_spawn_egg"
     },

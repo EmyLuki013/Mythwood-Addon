@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:moose",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "female": "textures/entity/moose_female",
+        "male": "textures/entity/moose_male"
+      },
+      "geometry": {
+        "default": "geometry.moose"
+      },
+      "render_controllers": ["controller.render.moose"],
+      "spawn_egg": {
+        "texture": "mythwood:moose_spawn_egg"
+      },
+      "animations": {
+        "controller_move": "controller.animation.moose_move",
+        "controller_attack": "controller.animation.moose_attack",
+        "idle": "animation.moose.idle",
+        "walk": "animation.moose.walk",
+        "run": "animation.moose.run",
+        "attack": "animation.moose.attack",
+        "roar": "animation.moose.roar",
+        "timeout": "animation.moose.timeout"
+      },
+      "scripts": {
+        "animate": ["controller_move", "controller_attack"]
+      }
+    }
+  }
+}

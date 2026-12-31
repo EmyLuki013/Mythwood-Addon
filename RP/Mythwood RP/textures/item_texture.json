@@ -29,6 +29,9 @@
     "mythwood:wild_boar_spawn_egg": {
       "textures": "textures/items/spawn_eggs/wild_boar_spawn_egg"
     },
+    "mythwood:moose_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/moose_spawn_egg"
+    },
     "mythwood:minshroom_spawn_egg": {
       "textures": "textures/items/spawn_eggs/minoshroom_spawn_egg"
     },

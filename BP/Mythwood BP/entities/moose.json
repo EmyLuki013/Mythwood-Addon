@@ -1,0 +1,210 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mythwood:moose",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "mythwood:moose_male": {
+        "minecraft:variant": {
+          "value": 1
+        }
+      },
+      "mythwood:moose_female": {
+        "minecraft:variant": {
+          "value": 0
+        }
+      },
+      "mythwood:moose_baby": {
+        "minecraft:is_baby": {},
+        "minecraft:scale": {
+          "value": 0.5
+        },
+        "minecraft:ageable": {
+          "duration": 1200,
+          "feed_items": "wheat",
+          "grow_up": {
+            "event": "minecraft:ageable_grow_up",
+            "target": "self"
+          }
+        },
+        "minecraft:behavior.follow_parent": {
+          "priority": 5,
+          "speed_multiplier": 1.1
+        }
+      },
+      "mythwood:moose_adult": {
+        "minecraft:scale": {
+          "value": 1.0
+        },
+        "minecraft:experience_reward": {
+          "on_bred": "math.random(1,3)",
+          "on_death": "query.last_hit_by_player?math.random(2,5):0"
+        },
+        "minecraft:loot": {
+          "table": "loot_tables/entites/moose.json"
+        },
+        "minecraft:breedable": {
+          "require_tame": false,
+          "breed_items": "wheat",
+          "breeds_with": {
+            "mate_type": "mythwood:moose",
+            "baby_type": "mythwood:moose",
+            "breed_event": {
+              "event": "minecraft:entity_born",
+              "target": "baby"
+            }
+          }
+        },
+        "minecraft:behavior.breed": {
+          "priority": 4,
+          "speed_multiplier": 1.0
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["mythwood", "moose", "mob"]
+      },
+      "minecraft:variant": {
+        "value": 0
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:breathable": {
+        "total_supply": 20,
+        "suffocate_time": 0
+      },
+      "minecraft:nameable": {},
+      "minecraft:leashable": {
+        "soft_distance": 5,
+        "hard_distance": 7,
+        "max_distance": 10
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 2.4
+      },
+      "minecraft:health": {
+        "value": 30,
+        "max": 30
+      },
+      "minecraft:attack": {
+        "damage": {
+          "range_min": 4,
+          "range_max": 7
+        }
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.5
+      },
+      "minecraft:movement": {
+        "value": 0.25
+      },
+      "minecraft:follow_range": {
+        "value": 20,
+        "max": 32
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_water": true,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1
+      },
+      "minecraft:behavior.delayed_attack": {
+        "priority": 2,
+        "attack_duration": 0.6,
+        "hit_delay_pct": 0.55,
+        "speed_multiplier": 1.4,
+        "reach_multiplier": 1.0,
+        "track_target": true
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 6,
+        "speed_multiplier": 0.75
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 10,
+        "probability": 0.02
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 8
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      },
+      "minecraft:conditional_bandwidth_optimization": {}
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "randomize": [
+          {
+            "weight": 90,
+            "trigger": "minecraft:spawn_adult"
+          },
+          {
+            "weight": 10,
+            "trigger": "minecraft:spawn_baby"
+          }
+        ]
+      },
+      "minecraft:spawn_adult": {
+        "randomize": [
+          {
+            "weight": 50,
+            "add": {
+              "component_groups": ["mythwood:moose_adult", "mythwood:moose_male"]
+            }
+          },
+          {
+            "weight": 50,
+            "add": {
+              "component_groups": ["mythwood:moose_adult", "mythwood:moose_female"]
+            }
+          }
+        ]
+      },
+      "minecraft:spawn_baby": {
+        "randomize": [
+          {
+            "weight": 50,
+            "add": {
+              "component_groups": ["mythwood:moose_baby", "mythwood:moose_male"]
+            }
+          },
+          {
+            "weight": 50,
+            "add": {
+              "component_groups": ["mythwood:moose_baby", "mythwood:moose_female"]
+            }
+          }
+        ]
+      },
+      "minecraft:entity_born": {
+        "trigger": "minecraft:spawn_baby"
+      },
+      "minecraft:ageable_grow_up": {
+        "remove": {
+          "component_groups": ["mythwood:moose_baby"]
+        },
+        "add": {
+          "component_groups": ["mythwood:moose_adult"]
+        }
+      }
+    }
+  }
+}

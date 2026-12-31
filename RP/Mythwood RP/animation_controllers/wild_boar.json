@@ -9,7 +9,7 @@
           "transitions": [
             { "run": "query.is_angry || query.modified_move_speed > 0.29" },
             { "walk": "query.modified_move_speed > 0.01" },
-            { "sniff": "query.random(0.0, 1.0) < 0.003" }
+            { "sniff": "query.variant == 1" }
           ],
           "blend_transition": 0.2
         },
@@ -32,9 +32,9 @@
         "sniff": {
           "animations": ["sniff"],
           "transitions": [
-            { "idle": "query.all_animations_finished" },
             { "run": "query.is_angry || query.modified_move_speed > 0.29" },
-            { "walk": "query.modified_move_speed > 0.01" }
+            { "walk": "query.modified_move_speed > 0.01" },
+            { "idle": "query.variant == 0" }
           ],
           "blend_transition": 0.2
         }
@@ -44,13 +44,13 @@
       "initial_state": "default",
       "states": {
         "default": {
-          "transitions": [{ "attack": "query.is_attacking" }],
+          "transitions": [{ "attack": "query.is_delayed_attacking" }],
           "blend_transition": 0.15
         },
         "attack": {
           "animations": ["attack"],
           "transitions": [
-            { "default": "!query.is_attacking && query.all_animations_finished" }
+            { "default": "!query.is_delayed_attacking && query.all_animations_finished" }
           ],
           "blend_transition": 0.15
         }

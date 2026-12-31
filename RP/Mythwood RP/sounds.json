@@ -51,9 +51,18 @@
         "events": {
           "ambient": "mob.pig.ambient",
           "step": "mob.pig.step",
-          "sniff": "mob.pig.step",
           "hurt": "mob.pig.hurt",
           "death": "mob.pig.death"
+        }
+      },
+      "mythwood:moose": {
+        "volume": 1,
+        "pitch": [0.85, 1.05],
+        "events": {
+          "ambient": "mob.cow.ambient",
+          "step": "mob.cow.step",
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.death"
         }
       }
     }

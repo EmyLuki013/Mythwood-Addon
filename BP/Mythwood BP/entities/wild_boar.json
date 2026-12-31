@@ -26,6 +26,19 @@
           "speed_multiplier": 1.1
         }
       },
+      "mythwood:wild_boar_sniffing": {
+        "minecraft:variant": {
+          "value": 1
+        },
+        "minecraft:timer": {
+          "time": 1,
+          "looping": false,
+          "time_down_event": {
+            "event": "mythwood:wild_boar_sniff_end",
+            "target": "self"
+          }
+        }
+      },
       "mythwood:wild_boar_adult": {
         "minecraft:scale": {
           "value": 1.0
@@ -69,6 +82,17 @@
         "suffocate_time": 0
       },
       "minecraft:nameable": {},
+      "minecraft:variant": {
+        "value": 0
+      },
+      "minecraft:timer": {
+        "time": 6,
+        "looping": true,
+        "time_down_event": {
+          "event": "mythwood:wild_boar_sniff_start",
+          "target": "self"
+        }
+      },
       "minecraft:leashable": {
         "soft_distance": 4,
         "hard_distance": 6,
@@ -111,9 +135,12 @@
       "minecraft:behavior.hurt_by_target": {
         "priority": 1
       },
-      "minecraft:behavior.melee_attack": {
+      "minecraft:behavior.delayed_attack": {
         "priority": 2,
+        "attack_duration": 0.5,
+        "hit_delay_pct": 0.55,
         "speed_multiplier": 1.35,
+        "reach_multiplier": 1.0,
         "track_target": true
       },
       "minecraft:behavior.nearest_attackable_target": {
@@ -154,6 +181,16 @@
       "minecraft:conditional_bandwidth_optimization": {}
     },
     "events": {
+      "mythwood:wild_boar_sniff_start": {
+        "add": {
+          "component_groups": ["mythwood:wild_boar_sniffing"]
+        }
+      },
+      "mythwood:wild_boar_sniff_end": {
+        "remove": {
+          "component_groups": ["mythwood:wild_boar_sniffing"]
+        }
+      },
       "minecraft:entity_spawned": {
         "randomize": [
           {

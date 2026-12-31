@@ -14,11 +14,11 @@
           "adjust_for_weather": false
         },
         "minecraft:weight": {
-          "default": 5
+          "default": 8
         },
         "minecraft:herd": {
-          "min_size": 1,
-          "max_size": 2
+          "min_size": 2,
+          "max_size": 3
         },
         "minecraft:biome_filter": [
           {
@@ -26,27 +26,22 @@
               {
                 "test": "has_biome_tag",
                 "operator": "==",
-                "value": "forest"
+                "value": "frozen"
               },
               {
                 "test": "has_biome_tag",
                 "operator": "==",
-                "value": "plains"
+                "value": "snowy_slopes"
               },
               {
                 "test": "has_biome_tag",
                 "operator": "==",
-                "value": "taiga"
+                "value": "ice_plains"
               },
               {
                 "test": "has_biome_tag",
                 "operator": "==",
-                "value": "swamp"
-              },
-              {
-                "test": "has_biome_tag",
-                "operator": "==",
-                "value": "mythwood:mushroom_forest"
+                "value": "frozen_peaks"
               }
             ]
           }

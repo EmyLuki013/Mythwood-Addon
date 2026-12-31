@@ -26,6 +26,15 @@
     "mythwood:penguim_spawn_egg": {
       "textures": "textures/items/spawn_eggs/pinguim_spawn_egg"
     },
+    "mythwood:lich_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/lich_spawn_egg"
+    },
+    "mythwood:ice_giant_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/ice_giant_spawn_egg"
+    },
+    "mythwood:doom_ghast_spawn_egg": {
+      "textures": "textures/items/spawn_eggs/doom_ghast_spawn_egg"
+    },
     "mythwood:wild_boar_spawn_egg": {
       "textures": "textures/items/spawn_eggs/wild_boar_spawn_egg"
     },

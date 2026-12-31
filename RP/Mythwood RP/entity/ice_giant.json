@@ -14,8 +14,7 @@
       },
       "render_controllers": ["controller.render.ice_giant"],
       "spawn_egg": {
-        "base_color": "#9C9393",
-        "overlay_color": "#FFFFFF"
+        "texture": "mythwood:ice_giant_spawn_egg"
       }
     }
   }

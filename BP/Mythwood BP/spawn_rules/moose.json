@@ -26,26 +26,6 @@
               {
                 "test": "has_biome_tag",
                 "operator": "==",
-                "value": "forest"
-              },
-              {
-                "test": "has_biome_tag",
-                "operator": "==",
-                "value": "plains"
-              },
-              {
-                "test": "has_biome_tag",
-                "operator": "==",
-                "value": "taiga"
-              },
-              {
-                "test": "has_biome_tag",
-                "operator": "==",
-                "value": "swamp"
-              },
-              {
-                "test": "has_biome_tag",
-                "operator": "==",
                 "value": "mythwood:mushroom_forest"
               }
             ]

@@ -14,8 +14,7 @@
       },
       "render_controllers": ["controller.render.lich"],
       "spawn_egg": {
-        "base_color": "#241E6F",
-        "overlay_color": "#B5BC73"
+        "texture": "mythwood:lich_spawn_egg"
       },
       "animations": {
         "casting": "animation.lich.casting",
@@ -24,9 +23,14 @@
       },
       "scripts": {
         "animate": [
-          "general",
           {
-            "move": "query.modified_move_speed>=0.1"
+            "casting": "query.variant > 0"
+          },
+          {
+            "general": "query.variant == 0"
+          },
+          {
+            "move": "query.variant == 0 && query.modified_move_speed >= 0.1"
           }
         ]
       }

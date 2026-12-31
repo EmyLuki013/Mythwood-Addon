@@ -6,8 +6,8 @@
     },
     "trunk": {
       "trunk_height": {
-        "range_min": 8,
-        "range_max": 16
+        "range_min": 16,
+        "range_max": 32
       },
       "trunk_block": {
         "name": "mythwood:canopy_log"

@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:doom_ghast",
+      "spawn_egg": {
+        "texture": "mythwood:doom_ghast_spawn_egg"
+      }
+    }
+  }
+}

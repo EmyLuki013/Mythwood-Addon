@@ -1,0 +1,45 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "mythwood:tri_bow",
+          "weight": 50
+        },
+        {
+          "type": "item",
+          "name": "mythwood:seeker_bow",
+          "weight": 50
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 7,
+        "max": 28
+      },
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:packed_ice",
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 32,
+        "max": 80
+      },
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:snowball",
+          "weight": 100
+        }
+      ]
+    }
+  ]
+}

@@ -18,8 +18,7 @@
         "controller.render.slime"
       ],
       "spawn_egg": {
-        "base_color": "#7AE3E8",
-        "overlay_color": "#78C3E1"
+        "texture": "mythwood:ice_queen_spawn_egg"
       },
       "animations": {
         "idle": "animation.ice_queen.idle",
@@ -38,6 +37,9 @@
           },
           {
             "run": "query.modified_move_speed>=0.5"
+          },
+          {
+            "attack": "query.is_delayed_attacking"
           }
         ]
       }

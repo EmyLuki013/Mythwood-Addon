@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mythwood:wild_boar",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/wild_boar"
+      },
+      "geometry": {
+        "default": "geometry.wild_boar"
+      },
+      "render_controllers": ["controller.render.wild_boar"],
+      "spawn_egg": {
+        "texture": "mythwood:wild_boar_spawn_egg"
+      },
+      "animations": {
+        "controller_move": "controller.animation.wild_boar_move",
+        "controller_attack": "controller.animation.wild_boar_attack",
+        "idle": "animation.wild_boar.idle",
+        "walk": "animation.wild_boar.walk",
+        "run": "animation.wild_boar.run",
+        "attack": "animation.wild_boar.attack",
+        "sniff": "animation.wild_boar.sniff"
+      },
+      "scripts": {
+        "animate": ["controller_move", "controller_attack"]
+      }
+    }
+  }
+}

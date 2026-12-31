@@ -44,6 +44,17 @@
           "ambient": "mob.penguin.ambient",
           "hurt": "mob.penguin.hurt"
         }
+      },
+      "mythwood:wild_boar": {
+        "volume": 1,
+        "pitch": [0.9, 1.1],
+        "events": {
+          "ambient": "mob.pig.ambient",
+          "step": "mob.pig.step",
+          "sniff": "mob.pig.step",
+          "hurt": "mob.pig.hurt",
+          "death": "mob.pig.death"
+        }
       }
     }
   }

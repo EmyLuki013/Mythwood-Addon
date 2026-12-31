@@ -1,0 +1,60 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.wild_boar_move": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": ["idle"],
+          "transitions": [
+            { "run": "query.is_angry || query.modified_move_speed > 0.29" },
+            { "walk": "query.modified_move_speed > 0.01" },
+            { "sniff": "query.random(0.0, 1.0) < 0.003" }
+          ],
+          "blend_transition": 0.2
+        },
+        "walk": {
+          "animations": ["walk"],
+          "transitions": [
+            { "run": "query.is_angry || query.modified_move_speed > 0.29" },
+            { "idle": "query.modified_move_speed <= 0.01 && !query.is_angry" }
+          ],
+          "blend_transition": 0.2
+        },
+        "run": {
+          "animations": ["run"],
+          "transitions": [
+            { "idle": "query.modified_move_speed <= 0.01 && !query.is_angry" },
+            { "walk": "query.modified_move_speed <= 0.29 && !query.is_angry" }
+          ],
+          "blend_transition": 0.2
+        },
+        "sniff": {
+          "animations": ["sniff"],
+          "transitions": [
+            { "idle": "query.all_animations_finished" },
+            { "run": "query.is_angry || query.modified_move_speed > 0.29" },
+            { "walk": "query.modified_move_speed > 0.01" }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.wild_boar_attack": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [{ "attack": "query.is_attacking" }],
+          "blend_transition": 0.15
+        },
+        "attack": {
+          "animations": ["attack"],
+          "transitions": [
+            { "default": "!query.is_attacking && query.all_animations_finished" }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

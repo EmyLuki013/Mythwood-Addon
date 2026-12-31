@@ -1,0 +1,11 @@
+{
+  "id": "5c7c3f3fd9f444f0ababbba7d9dec788",
+  "name": "Mythwood-Addon",
+  "namespace": "mythwood",
+  "description": "",
+  "path": "C:\\Development\\Mythwood-Addon",
+  "format_version": "1.20.80",
+  "icon": "pack_icon.png",
+  "created_at": "2026-12-31T01:41:11+00:00",
+  "updated_at": "2026-12-31T01:45:29+00:00"
+}

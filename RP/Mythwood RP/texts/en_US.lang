@@ -23,6 +23,8 @@ entity.mythwood:ice_giant.name=Ice Giant
 item.spawn_egg.entity.mythwood:ice_giant.name=Spawn Ice Giant
 entity.mythwood:minoshroom.name=Minoshroom
 item.spawn_egg.entity.mythwood:minoshroom.name=Spawn Minoshroom
+entity.mythwood:wild_boar.name=Wild Boar
+item.spawn_egg.entity.mythwood:wild_boar.name=Spawn Wild Boar
 
 # ===== Entities: Arrows =====
 entity.mythwood:ender_arrow.name=Ender Arrow

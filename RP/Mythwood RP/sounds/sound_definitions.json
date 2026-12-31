@@ -110,6 +110,14 @@
     "category": "neutral",
     "sounds": ["sounds/mob/penguin/hurt"]
   },
+  "mob.squirrel.ambient": {
+    "category": "neutral",
+    "sounds": ["sounds/mob/squirrel/ambient", "sounds/mob/squirrel/ambient2"]
+  },
+  "mob.squirrel.hurt": {
+    "category": "neutral",
+    "sounds": ["sounds/mob/squirrel/hurt"]
+  },
   "random.freezing": {
     "category": "neutral",
     "sounds": ["sounds/random/freezing"]

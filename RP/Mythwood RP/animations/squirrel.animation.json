@@ -1,0 +1,95 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.squirrel.walking": {
+			"loop": true,
+			"animation_length": 0.6667,
+			"bones": {
+				"Squirrel": {
+					"rotation": {
+						"0.0": [15, 0, 0],
+						"0.3333": [-17.5, 0, 0],
+						"0.6667": [15, 0, 0]
+					}
+				},
+				"Leg2": {
+					"rotation": {
+						"0.0": [-25, 0, 0],
+						"0.3333": [67.5, 0, 0],
+						"0.6667": [-25, 0, 0]
+					}
+				},
+				"Leg": {
+					"rotation": {
+						"0.0": [-12.5, 0, 0],
+						"0.3333": [67.5, 0, 0],
+						"0.6667": [-12.5, 0, 0]
+					}
+				},
+				"Hand2": {
+					"rotation": {
+						"0.0": [40, 0, 0],
+						"0.3333": [-15, 0, 0],
+						"0.6667": [40, 0, 0]
+					}
+				},
+				"Hand": {
+					"rotation": {
+						"0.0": [42.5, 0, 0],
+						"0.3333": [-20, 0, 0],
+						"0.6667": [42.5, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.squirrel.tail": {
+			"loop": true,
+			"animation_length": 1.2917,
+			"bones": {
+				"Tail": {
+					"rotation": {
+						"0.0": [20, 0, 0],
+						"0.6667": [-22.5, 0, 0],
+						"1.2917": [20, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.squirrel.baby_transform": {
+			"loop": true,
+			"bones": {
+				"Head": {
+					"position": [0, 3, 0],
+					"scale": 1.5
+				}
+			}
+		},
+		"animation.squirrel.sitting": {
+			"loop": true,
+			"bones": {
+				"Squirrel": {
+					"rotation": [-42.5, 0, 0],
+					"position": [0, 3, 0]
+				},
+				"Tail": {
+					"rotation": [47.5, 0, 0]
+				},
+				"Head": {
+					"rotation": [45, 0, 0]
+				},
+				"Leg2": {
+					"rotation": [45, 0, 0]
+				},
+				"Leg": {
+					"rotation": [42.5, 0, 0]
+				},
+				"Hand2": {
+					"rotation": [37.5, 0, 0]
+				},
+				"Hand": {
+					"rotation": [45, 0, 0]
+				}
+			}
+		}
+	}
+}

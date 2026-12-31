@@ -1,0 +1,46 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "mythwood:squirrel",
+			"enable_attachables": true,
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/squirrel"
+			},
+			"geometry": {
+				"default": "geometry.squirrel"
+			},
+			"render_controllers": [
+				"controller.render.squirrel"
+			],
+			"spawn_egg": {
+				"texture": "mythwood:squirrel_spawn_egg"
+			},
+			"animations": {
+				"tail": "animation.squirrel.tail",
+				"walking": "animation.squirrel.walking",
+				"sitting": "animation.squirrel.sitting",
+				"baby_transform": "animation.squirrel.baby_transform",
+				"look_at_target": "animation.common.look_at_target"
+			},
+			"scripts": {
+				"animate": [
+					"tail",
+					"look_at_target",
+					{
+						"walking": "query.modified_move_speed >= 0.01"
+					},
+					{
+						"sitting": "query.is_sitting"
+					},
+					{
+						"baby_transform": "query.is_baby"
+					}
+				]
+			}
+		}
+	}
+}

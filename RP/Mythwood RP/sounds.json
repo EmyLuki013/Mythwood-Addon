@@ -74,6 +74,14 @@
           "hurt": "mob.cow.hurt",
           "death": "mob.cow.death"
         }
+      },
+      "mythwood:squirrel": {
+        "volume": 1,
+        "pitch": [0.9, 1.1],
+        "events": {
+          "ambient": "mob.squirrel.ambient",
+          "hurt": "mob.squirrel.hurt"
+        }
       }
     }
   }

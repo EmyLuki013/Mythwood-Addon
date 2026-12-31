@@ -29,6 +29,8 @@ entity.mythwood:moose.name=Moose
 item.spawn_egg.entity.mythwood:moose.name=Spawn Moose
 entity.mythwood:mastodon.name=Mastodon
 item.spawn_egg.entity.mythwood:mastodon.name=Spawn Mastodon
+entity.mythwood:squirrel.name=Squirrel
+item.spawn_egg.entity.mythwood:squirrel.name=Spawn Squirrel
 
 # ===== Entities: Arrows =====
 entity.mythwood:ender_arrow.name=Ender Arrow
